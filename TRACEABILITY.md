@@ -405,18 +405,18 @@ Paragraphs added or changed by change request CR-047 in 1.0.0-rc.8. The earlier 
 
 | Row | Guide section | Paragraph |
 |---|---|---|
-| CR047-01 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 1, N; the Tools add to the order the abstracts of the packages it depends on) |
-| CR047-02 | §9 Commitments and artifacts | Work Package record (CR-047 rule 2, N; dependencies declared, or none declared explicitly) |
+| CR047-01 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 1, N; the Tools add to the order the abstracts of the packages it depends on; to the roles that do not receive the lessons register only the product files cited among the artifacts, CR-047 decision D1) |
+| CR047-02 | §9 Commitments and artifacts | Work Package record (CR-047 rule 2, N; dependencies declared, or none declared explicitly; the dependency of the phase counts as declared for the phase packages the environment opens) |
 | CR047-03 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 3, N; abstract with fixed fields, checked by the Tools) |
 | CR047-04 | §8 Lifecycle and events | Phases and decisions (CR-047 rule 4, N; abstract at every phase closure) |
-| CR047-05 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 5, N; lessons register, not given to roles under hard blinding or independent context) |
-| CR047-06 | §6 Competition and independent verification | Review by samples (CR-047 rule 6, N; criteria before construction, cases with the reviewer, undisclosed cases, negative control) |
+| CR047-05 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 5, N; lessons register, given to every role not under hard blinding or independent context and not to those roles, the Design Thinking Facilitator and the Discovery group on Discovery packages included, CR-047 decision D1) |
+| CR047-06 | §6 Competition and independent verification | Review by samples (CR-047 rule 6, N; criteria before construction in the order of the builder and of the reviewer, other cases with the reviewer, undisclosed cases, negative control, the builder receives the cause recorded by the reviewer) |
 | CR047-07 | §6 Competition and independent verification / §9 Commitments and artifacts | Review by samples; Work Package record (CR-047 rule 7, N; regression set and round limit) |
-| CR047-08 | §11 Environment, execution and agent security | Test isolation (CR-047 rule 8, N; new paragraph) |
+| CR047-08 | §11 Environment, execution and agent security | Test isolation (CR-047 rule 8, N; new paragraph; proofs run and recorded with a passed outcome, checked by the Tools, CR-047 decision D3) |
 | CR047-09 | §9.1 Test practices | Test types, item Acceptance testing (CR-047 rule 9, N; use judgment goes to the Human Manager early) |
-| CR047-10 | §12 Writing for the Human Manager | Messages between agents (CR-047 rule 10, N; review order with fixed fields) |
+| CR047-10 | §12 Writing for the Human Manager | Messages between agents (CR-047 rule 10, N; review order of a construction Work Package with a fixed field; orders built around a fixed object name it, CR-047 decision D4) |
 | CR047-11 | §8 Lifecycle and events | Phases and decisions, item Design and planning (CR-047 rule 11, N; staffing check at closure) |
-| CR047-12 | §9 Commitments and artifacts | Manager View (CR-047 rule 12, N; when the AI Manager writes) |
+| CR047-12 | §9 Commitments and artifacts | Manager View (CR-047 rule 12, N; when the AI Manager writes; every other matter goes to the Manager View) |
 
 ## Count check
 

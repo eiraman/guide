@@ -39,13 +39,29 @@ DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
   Work Package» (rules 2, 7), «Revisione a campione» (rules 6, 7), «Vista del Manager» (rule 12), «Collaudo di
   accettazione» (rule 9), «Messaggi tra agenti» (rule 10) and the new paragraph «Isolamento dei test» (rule 8).
 - Title block and «Nota alla traduzione»: version 1.0.0-rc.8, December 2026.
-- **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager (the Manager AI scrive fuori dalla Vista solo su una decisione riservata al Manager umano, alla chiusura di una fase o in caso di incidente; gli Strumenti instradano ogni altra questione alla Vista),
+- **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager (the Manager AI scrive fuori dalla Vista solo su una decisione riservata al Manager umano, alla chiusura di una fase o in caso di incidente; ogni altra questione DEVE andare alla Vista),
   §6 Revisione a campione, §7.1 and §9 on attempts and correction rounds, §7 registro delle lezioni, §8 Design e
   planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» is the DEVE of rule 11, counted in the 24. The note «Nota alla traduzione» and this changelog no longer name the branch.
+- **CR-047, alignment with the role-profiles registry** (decisions D1, D3, D4 of the AI Coordinator; D3 awaits
+  the Human Manager's confirmation at release), translated as in the source, with no key word added or removed:
+  rule 1, «Ai ruoli che non ricevono il registro delle lezioni, gli Strumenti danno invece solo i file di prodotto
+  che quegli abstract citano tra i loro artefatti» (D1); rule 5, the register goes to «ogni ruolo che non lavora
+  in hard blinding o in un contesto indipendente», and the Design Thinking Facilitator and, «nei pacchetti di
+  Scoperta», «i membri del gruppo di Scoperta» join the roles that do not receive it (D1); rule 8, the two proofs
+  «DEVONO essere eseguite e registrate [...] con esito superato» and «Gli Strumenti DEVONO controllare la prova
+  registrata e il suo esito» (D3); rule 12, «ogni altra questione DEVE andare alla Vista del Manager»; rule 10,
+  «Un ordine di revisione di un Work Package di costruzione DEVE portare un campo fisso», and the orders the
+  Tools build around a fixed object name it (D4); rule 2, «Per i pacchetti di fase che l'ambiente apre, la
+  dipendenza della fase vale come dichiarata»; rule 6, the criteria enter «l'ordine di chi costruisce e del
+  revisore», «Gli altri casi restano al revisore», and «chi costruisce DEVE ricevere la causa registrata dal
+  revisore».
+- **Terms**: «cicli di correzione» becomes «giri di correzione» in §7.1 and §9 (in this translation «ciclo» is the
+  governance cycle; «giro» is already the term for *round*). `GLOSSARY.it.md` adds the terms of CR-047: registro
+  delle lezioni, giri di correzione, insieme di regressione, controllo degli organici, isolamento dei test.
 - **CR-048, aligned with the source**: the repetitions removed and the typos fixed in the English text are removed
   and fixed in the same places, with the same key words (§4, §6, §7, §8, §9, §10, §11, §12, §14, §14.2, §15); the
   Italian text takes the capitals of «gate di applicabilità» in §2.
-- **CR-048, references**: «Hard blinding» by paragraph name in §7 «Un nuovo agente per ogni Work Package», and in §7.1 the only reference to §9 is to the correction cycles, as in the source. The version of the translation is not changed.
+- **CR-048, references**: «Hard blinding» by paragraph name in §7 «Un nuovo agente per ogni Work Package», and in §7.1 the only reference to §9 is to the correction rounds («giri di correzione»), as in the source. The version of the translation is not changed.
 
 ## [1.0.0-rc.7+it.1] - 2026-11-28
 

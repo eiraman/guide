@@ -144,6 +144,7 @@ I nomi dei gruppi di lavoro restano come nei documenti di comunità: DevSecOps &
 | Discovery | Scoperta | S, W (nei profili anche «Discovery») |
 | Proof of concept | Proof of concept | S («POC») |
 | Design and planning | Design e planning | S |
+| staffing check | controllo degli organici | P |
 | Scale | Scale | S |
 | Acceptance and operation | Accettazione ed esercizio | S |
 | Discovery group | gruppo di Scoperta | P («gruppo di Discovery») |
@@ -152,6 +153,7 @@ I nomi dei gruppi di lavoro restano come nei documenti di comunità: DevSecOps &
 | question round | giro di domande | P |
 | question register | registro delle domande | P |
 | round | giro | S |
+| correction rounds | giri di correzione | P |
 | divergence / convergence | divergenza / convergenza | S |
 | assumption / supposition | assunzione / supposizione | P |
 | confidence level | livello di confidenza | P |
@@ -200,6 +202,8 @@ I nomi dei gruppi di lavoro restano come nei documenti di comunità: DevSecOps &
 | logs (del Development Environment, §1) | log | S |
 | inputs (del Manager umano ai gate) | input | N (S: «spunti») |
 | regression (to pass) | test di regressione | N |
+| regression set | insieme di regressione | P |
+| lessons register | registro delle lezioni | P |
 | compute | capacità di calcolo | S |
 
 ## 8. Applicabilità e sicurezza
@@ -224,6 +228,7 @@ I nomi dei gruppi di lavoro restano come nei documenti di comunità: DevSecOps &
 | processing (di dati personali) | trattamento | S |
 | Questions for the organisation | Domande all'organizzazione | P |
 | test data / masked data | dati di prova / dati mascherati | P |
+| Test isolation | Isolamento dei test | P |
 | Running above the qualified level | Esecuzione sopra il livello qualificato | P |
 | Moving up / Automatic downgrade / Class change | Salita / Discesa automatica / Cambio di classe | S |
 | preview | anteprima | P |

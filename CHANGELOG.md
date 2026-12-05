@@ -61,34 +61,39 @@ MUST of the staffing check of rule 11, made normative at the independent review)
 ### Added
 
 - §7, *A new agent for every Work Package*: the Tools MUST add to the order of a Work Package the handover
-  abstract of every package it depends on (CR-047, rule 1).
+  abstract of every package it depends on; to the roles that do not receive the lessons register they give
+  instead only the product files that those abstracts cite among their artifacts (CR-047, rule 1, decision D1).
 - §9, *Work Package record*: a Work Package MUST declare its dependencies when it is opened, and declaring none is
-  explicit; a package without the declaration is not ready (CR-047, rule 2).
+  explicit; a package without the declaration is not ready; for the phase packages that the environment opens,
+  the dependency of the phase counts as declared (CR-047, rule 2).
 - §7, *A new agent for every Work Package*: the abstract is a message in the agent dialect with fixed fields, each
   once, and the Tools MUST check that every field is present and not empty (CR-047, rule 3).
 - §8, *Phases and decisions*: Discovery, proof of concept and Design and planning MUST each also close with a
   handover abstract (CR-047, rule 4).
 - §7, *A new agent for every Work Package*: the project MUST keep a lessons register, with one line per closed
-  package; the Tools MUST add it to the order of executors under soft blinding and MUST NOT give it to roles
-  under hard blinding or in an independent context (reviewers, testers acting as verifiers, the K1 judge, the AI
-  Reviewer, the Security Officer), because of Context Consistency and Independence (CR-047, rule 5).
+  package; the Tools MUST add it to the order of every role that does not work under hard blinding or in an
+  independent context and MUST NOT give it to those roles (reviewers, testers acting as verifiers, the K1 judge,
+  the AI Reviewer, the Security Officer, the Design Thinking Facilitator and, on Discovery packages, the members
+  of the Discovery group), because of Context Consistency and Independence (CR-047, rule 5, decision D1).
 - §6, *Review by samples*: review criteria, with one or two example cases, MUST be fixed before construction and
-  enter the builder's order; the cases stay with the reviewer, which MUST add undisclosed cases and run at least
-  one negative control; the builder MUST NOT see the test set and receives the cause of a rejection, not the
-  list (CR-047, rule 6).
+  enter the order of the builder and of the reviewer; the other cases stay with the reviewer, which MUST add
+  undisclosed cases and run at least one negative control; the builder MUST NOT see the test set and MUST
+  receive the cause of a rejection recorded by the reviewer, not the list of cases (CR-047, rule 6).
 - §6, *Review by samples*: every defect a review rejects MUST become a permanent check of the project, run at
   every later review of the same area (CR-047, rule 7, regression set).
 - §9, *Work Package record*: the mandate MUST set the maximum number of correction rounds per Work Package, and
   when they are exhausted the AI Coordinator MUST send an open choice to the AI Manager; the Guide gives no
   value (CR-047, rule 7, round limit).
-- §11, *Test isolation* (new paragraph): before any start of a trial build the Tools MUST prove that test data
-  and settings are separate from the Human Manager's real ones, with a positive and a negative proof recorded
-  among the evidence; without it the environment MUST Deny the start (CR-047, rule 8).
+- §11, *Test isolation* (new paragraph): before any start of a trial build, a positive and a negative proof that
+  test data and settings are separate from the Human Manager's real ones MUST be run and recorded among the
+  evidence with a passed outcome; the Tools MUST check the recorded proof and its outcome, and without it the
+  environment MUST Deny the start (CR-047, rule 8, decision D3).
 - §9.1, *Test types*, Acceptance testing: when an acceptance criterion is a use judgment of the Human Manager, the
   first delivery MUST be a short trial for them; a substitute indicator MAY support it and MUST NOT replace it
   (CR-047, rule 9).
-- §12, *Messages between agents*: a review order MUST carry fixed fields for the object under review, the claim
-  to verify and the file against which to verify it (CR-047, rule 10).
+- §12, *Messages between agents*: a review order of a construction Work Package MUST carry a fixed field with
+  the object under review, the claim to verify and the file against which to verify it; review orders that the
+  Tools build around a fixed object name it in the order (CR-047, rule 10, decision D4).
 - §8, *Phases and decisions*, Design and planning: it closes with a staffing check of the roles that construction
   needs and those missing from the registry, with the decision on how to cover each (CR-047, rule 11, made normative at the independent review).
 - §9, *Manager View*: outside it, the AI Manager writes to the Human Manager only on a decision reserved to them,
@@ -103,8 +108,8 @@ MUST of the staffing check of rule 11, made normative at the independent review)
   take the capitals they have elsewhere; §7, the cross-reference to *Promotion and reduction* loses the
   guillemets; §15, *Measuring the method*, "do not make up with their own ability for what is missing" becomes
   "do not make up for what is missing with their own ability". The Italian text is aligned.
-- CR-048, after the independent review, wording of CR-047 rules that no longer left a gap: §9 *Manager View*, the
-  Tools MUST route every other matter to the Manager View, and the AI Manager writes elsewhere only under its second
+- CR-048, after the independent review, wording of CR-047 rules that no longer left a gap: §9 *Manager View*,
+  every other matter MUST go to the Manager View (see the alignment below), and the AI Manager writes elsewhere only under its second
   law on a decision reserved to the Human Manager (§4, *Approvals in the Human Manager's stead*), at a phase
   closure or on an incident; §6 *Review by samples*, the undisclosed cases of the reviewer are
   the hidden part that K5 requires, and the reviewer gives the builder the cause of a rejection; §7.1 and §9, the
@@ -114,6 +119,21 @@ MUST of the staffing check of rule 11, made normative at the independent review)
   register, which the AI Coordinator passes by reference without being a recipient of its content, and
   "artifacts" spelled as in §9; §8 *Phases and decisions*, Design and planning MUST close with a staffing check
   (CR-047 rule 11, made normative here; its MUST is counted with the rules); §11 *Test isolation* (Italian), the environment applies a Deny.
+- CR-047, alignment with the role-profiles registry after its independent review, decisions taken by the AI
+  Coordinator (D3 awaits the Human Manager's confirmation at release); no key word added or removed: rule 1, the
+  roles that do not receive the lessons register get only the product files cited among the artifacts of the
+  abstracts (CR-047, decision D1); rule 5, the register goes to every role not under hard blinding or in an
+  independent context, and the Design Thinking Facilitator and, on Discovery packages, the members of the
+  Discovery group join the roles that do not receive it (CR-047, decision D1); rule 8, the two proofs are run and
+  recorded with a passed outcome and the Tools check the recorded proof instead of proving (CR-047, decision D3);
+  rule 12, "the Tools MUST route every other matter" becomes "every other matter MUST go" to the Manager View;
+  rule 10, the review order of a construction Work Package carries one fixed field, and orders the Tools build
+  around a fixed object name it (CR-047, decision D4); rule 2, the dependency of the phase counts as declared for
+  the phase packages that the environment opens; rule 6, the criteria enter the order of the reviewer too, "the
+  other cases" stay with the reviewer, and after a rejection the builder MUST receive the cause recorded by the
+  reviewer. The Italian text is aligned, and «cicli di correzione» becomes «giri di correzione» (in the Italian
+  Guide «ciclo» is the governance cycle). `translations/it/GLOSSARY.it.md`: lessons register, correction rounds,
+  regression set, staffing check, test isolation. `TRACEABILITY.md`: rows CR047-01, -02, -05, -06, -08, -10, -12.
 - CR-048, after the independent review, references: §7 *A new agent for every Work Package* refers to *Hard
   blinding* by paragraph name, as the other references inside the section do; §7.1 *Promotion*, the attempts are
   those of the Work Package record and the only reference to §9 is to the correction rounds; `TRACEABILITY.md`
