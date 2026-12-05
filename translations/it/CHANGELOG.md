@@ -42,8 +42,9 @@ DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
 - **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager (the Manager AI scrive fuori dalla Vista solo su una decisione riservata al Manager umano, alla chiusura di una fase o in caso di incidente; ogni altra questione DEVE andare alla Vista),
   §6 Revisione a campione, §7.1 and §9 on attempts and correction rounds, §7 registro delle lezioni, §8 Design e
   planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» is the DEVE of rule 11, counted in the 24. The note «Nota alla traduzione» and this changelog no longer name the branch.
-- **CR-047, alignment with the role-profiles registry** (decisions D1, D3, D4 of the AI Coordinator; D3 awaits
-  the Human Manager's confirmation at release), translated as in the source, with no key word added or removed:
+- **CR-047, alignment with the role-profiles registry** (role-profiles registry 0.13.0, decisions D1, D3, D4 of
+  the AI Coordinator; D3 awaits the Human Manager's confirmation at release), translated as in the source, with
+  no key word added or removed:
   rule 1, «Ai ruoli che non ricevono il registro delle lezioni, gli Strumenti danno invece solo i file di prodotto
   che quegli abstract citano tra i loro artefatti» (D1); rule 5, the register goes to «ogni ruolo che non lavora
   in hard blinding o in un contesto indipendente», and the Design Thinking Facilitator and, «nei pacchetti di

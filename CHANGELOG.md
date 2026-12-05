@@ -62,7 +62,7 @@ MUST of the staffing check of rule 11, made normative at the independent review)
 
 - §7, *A new agent for every Work Package*: the Tools MUST add to the order of a Work Package the handover
   abstract of every package it depends on; to the roles that do not receive the lessons register they give
-  instead only the product files that those abstracts cite among their artifacts (CR-047, rule 1, decision D1).
+  instead only the product files that those abstracts cite among their artifacts (CR-047, rule 1; role-profiles registry 0.13.0, decision D1).
 - §9, *Work Package record*: a Work Package MUST declare its dependencies when it is opened, and declaring none is
   explicit; a package without the declaration is not ready; for the phase packages that the environment opens,
   the dependency of the phase counts as declared (CR-047, rule 2).
@@ -87,13 +87,13 @@ MUST of the staffing check of rule 11, made normative at the independent review)
 - §11, *Test isolation* (new paragraph): before any start of a trial build, a positive and a negative proof that
   test data and settings are separate from the Human Manager's real ones MUST be run and recorded among the
   evidence with a passed outcome; the Tools MUST check the recorded proof and its outcome, and without it the
-  environment MUST Deny the start (CR-047, rule 8, decision D3).
+  environment MUST Deny the start (CR-047, rule 8; role-profiles registry 0.13.0, decision D3).
 - §9.1, *Test types*, Acceptance testing: when an acceptance criterion is a use judgment of the Human Manager, the
   first delivery MUST be a short trial for them; a substitute indicator MAY support it and MUST NOT replace it
   (CR-047, rule 9).
 - §12, *Messages between agents*: a review order of a construction Work Package MUST carry a fixed field with
   the object under review, the claim to verify and the file against which to verify it; review orders that the
-  Tools build around a fixed object name it in the order (CR-047, rule 10, decision D4).
+  Tools build around a fixed object name it in the order (CR-047, rule 10; role-profiles registry 0.13.0, decision D4).
 - §8, *Phases and decisions*, Design and planning: it closes with a staffing check of the roles that construction
   needs and those missing from the registry, with the decision on how to cover each (CR-047, rule 11, made normative at the independent review).
 - §9, *Manager View*: outside it, the AI Manager writes to the Human Manager only on a decision reserved to them,
@@ -112,8 +112,8 @@ MUST of the staffing check of rule 11, made normative at the independent review)
   every other matter MUST go to the Manager View (see the alignment below), and the AI Manager writes elsewhere only under its second
   law on a decision reserved to the Human Manager (§4, *Approvals in the Human Manager's stead*), at a phase
   closure or on an incident; §6 *Review by samples*, the undisclosed cases of the reviewer are
-  the hidden part that K5 requires, and the reviewer gives the builder the cause of a rejection; §7.1 and §9, the
-  attempts of Promotion and the correction rounds are two counters, "maximum correction rounds" joins the Work
+  the hidden part that K5 requires, and after a rejection the builder MUST receive the cause recorded by the reviewer
+  (see the alignment below); §7.1 and §9, the attempts of Promotion and the correction rounds are two counters, "maximum correction rounds" joins the Work
   Package record, and the outcome of exhausted attempts stays as in rc.7 (a decision point); §7 *A new
   agent for every Work Package*, "including" in place of "that is" for the roles that do not receive the lessons
   register, which the AI Coordinator passes by reference without being a recipient of its content, and
