@@ -120,7 +120,7 @@ MUST of the staffing check of rule 11, made normative at the independent review)
   "artifacts" spelled as in §9; §8 *Phases and decisions*, Design and planning MUST close with a staffing check
   (CR-047 rule 11, made normative here; its MUST is counted with the rules); §11 *Test isolation* (Italian), the environment applies a Deny.
 - CR-047, alignment with the role-profiles registry after its independent review, decisions taken by the AI
-  Coordinator (D3 awaits the Human Manager's confirmation at release); no key word added or removed: rule 1, the
+  Coordinator (D3 confirmed by the Human Manager on 5 December 2026); no key word added or removed: rule 1, the
   roles that do not receive the lessons register get only the product files cited among the artifacts of the
   abstracts (CR-047, decision D1); rule 5, the register goes to every role not under hard blinding or in an
   independent context, and the Design Thinking Facilitator and, on Discovery packages, the members of the

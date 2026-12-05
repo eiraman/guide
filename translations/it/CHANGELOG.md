@@ -43,7 +43,7 @@ DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
   §6 Revisione a campione, §7.1 and §9 on attempts and correction rounds, §7 registro delle lezioni, §8 Design e
   planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» is the DEVE of rule 11, counted in the 24. The note «Nota alla traduzione» and this changelog no longer name the branch.
 - **CR-047, alignment with the role-profiles registry** (role-profiles registry 0.13.0, decisions D1, D3, D4 of
-  the AI Coordinator; D3 awaits the Human Manager's confirmation at release), translated as in the source, with
+  the AI Coordinator; D3 confirmed by the Human Manager on 5 December 2026), translated as in the source, with
   no key word added or removed:
   rule 1, «Ai ruoli che non ricevono il registro delle lezioni, gli Strumenti danno invece solo i file di prodotto
   che quegli abstract citano tra i loro artefatti» (D1); rule 5, the register goes to «ogni ruolo che non lavora
