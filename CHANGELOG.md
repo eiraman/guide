@@ -107,7 +107,7 @@ CR-047 alone were 437, 78, 7, 3 and 39).
   law for what §4 brings to the Human Manager; §6 *Review by samples*, the undisclosed cases of the reviewer are
   the hidden part that K5 requires, and the reviewer gives the builder the cause of a rejection; §7.1 and §9, the
   attempts of Promotion and the correction rounds are two counters, "maximum correction rounds" joins the Work
-  Package record, and exhausted attempts go to the AI Manager as an open choice, as exhausted rounds do; §7 *A new
+  Package record, and the outcome of exhausted attempts stays as in rc.7 (a decision point); §7 *A new
   agent for every Work Package*, "including" in place of "that is" for the roles that do not receive the lessons
   register, which the AI Coordinator passes by reference without being a recipient of its content, and
   "artifacts" spelled as in §9; §8 *Phases and decisions*, Design and planning MUST close with a staffing check
