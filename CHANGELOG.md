@@ -46,6 +46,61 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
   2026-11-27, with no change to the text; the "Not verified" point is closed under D-IT-1 (CR-032). The Guide version and the
   translation version are unchanged, and nothing is tagged (VERSIONING §1, notes).
 
+## [1.0.0-rc.8] - 2026-12-05
+
+Eighth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
+implements change request CR-047, approved by the Human Manager on 5 December 2026, from evidence of a real
+project run on the kit of 1.0.0-rc.7: the context that a closing agent leaves must reach the agents that
+continue, and the build and review loop must converge. The twelve rules of CR-047 extend existing paragraphs;
+none is removed or weakened. RFC 2119 key words in the whole Guide, from 1.0.0-rc.7: MUST 414 → 437, MUST NOT
+75 → 78, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 38 → 39.
+
+### Added
+
+- §7, *A new agent for every Work Package*: the Tools MUST add to the order of a Work Package the handover
+  abstract of every package it depends on (CR-047, rule 1).
+- §9, *Work Package record*: a Work Package MUST declare its dependencies when it is opened, and declaring none is
+  explicit; a package without the declaration is not ready (CR-047, rule 2).
+- §7, *A new agent for every Work Package*: the abstract is a message in the agent dialect with fixed fields, each
+  once, and the Tools MUST check that every field is present and not empty (CR-047, rule 3).
+- §8, *Phases and decisions*: Discovery, proof of concept and Design and planning MUST each also close with a
+  handover abstract (CR-047, rule 4).
+- §7, *A new agent for every Work Package*: the project MUST keep a lessons register, with one line per closed
+  package; the Tools MUST add it to the order of executors under soft blinding and MUST NOT give it to roles
+  under hard blinding or in an independent context (reviewers, testers acting as verifiers, the K1 judge, the AI
+  Reviewer, the Security Officer), because of Context Consistency and Independence (CR-047, rule 5).
+- §6, *Review by samples*: review criteria, with one or two example cases, MUST be fixed before construction and
+  enter the builder's order; the cases stay with the reviewer, which MUST add undisclosed cases and run at least
+  one negative control; the builder MUST NOT see the test set and receives the cause of a rejection, not the
+  list (CR-047, rule 6).
+- §6, *Review by samples*: every defect a review rejects MUST become a permanent check of the project, run at
+  every later review of the same area (CR-047, rule 7, regression set).
+- §9, *Work Package record*: the mandate MUST set the maximum number of correction rounds per Work Package, and
+  when they are exhausted the AI Coordinator MUST send an open choice to the AI Manager; the Guide gives no
+  value (CR-047, rule 7, round limit).
+- §11, *Test isolation* (new paragraph): before any start of a trial build the Tools MUST prove that test data
+  and settings are separate from the Human Manager's real ones, with a positive and a negative proof recorded
+  among the evidence; without it the environment MUST Deny the start (CR-047, rule 8).
+- §9.1, *Test types*, Acceptance testing: when an acceptance criterion is a use judgment of the Human Manager, the
+  first delivery MUST be a short trial for them; a substitute indicator MAY support it and MUST NOT replace it
+  (CR-047, rule 9).
+- §12, *Messages between agents*: a review order MUST carry fixed fields for the object under review, the claim
+  to verify and the file against which to verify it (CR-047, rule 10).
+- §8, *Phases and decisions*, Design and planning: it closes with a staffing check of the roles that construction
+  needs and those missing from the registry, with the decision on how to cover each (CR-047, rule 11).
+- §9, *Manager View*: outside it, the AI Manager writes to the Human Manager only on a decision reserved to them,
+  at a phase closure or on an incident; every other matter MUST go to the Manager View (CR-047, rule 12).
+- `TRACEABILITY.md`: rows CR047-01 to CR047-12; `README.md` and the title block follow the version.
+- `translations/it/`: the Italian text carries the same twelve rules, version `1.0.0-rc.8+it.1`.
+
+### Changed
+
+- Title block and `README.md`: version 1.0.0-rc.8, December 2026.
+
+### Removed
+
+- Nothing.
+
 ## [1.0.0-rc.7] - 2026-11-28
 
 Seventh release candidate. Not yet in force and **not measured**: no measurement campaign of the method has been
@@ -618,7 +673,9 @@ The method was published before as an Italian specification, numbered 0.1, 0.2 a
 which are not versions of this Guide and were not released from this repository. Their content is
 summarised in [HISTORY.md](HISTORY.md); the text of 0.3 is in [history/](history/).
 
-[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.6...main
+[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...main
+[1.0.0-rc.8]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...v1.0.0-rc.8
+[1.0.0-rc.7]: https://github.com/eiraman/guide/compare/v1.0.0-rc.6...v1.0.0-rc.7
 [1.0.0-rc.6]: https://github.com/eiraman/guide/compare/v1.0.0-rc.5...v1.0.0-rc.6
 [1.0.0-rc.5]: https://github.com/eiraman/guide/compare/v1.0.0-rc.4...v1.0.0-rc.5
 [1.0.0-rc.4]: https://github.com/eiraman/guide/compare/v1.0.0-rc.3...v1.0.0-rc.4

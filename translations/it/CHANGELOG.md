@@ -23,6 +23,21 @@ the `guide` repository.
 
 ## [Unreleased]
 
+## [1.0.0-rc.8+it.1] - 2026-12-05
+
+Translation of The Eiraman Guide 1.0.0-rc.8 (candidate, branch `cr-047-guida`, not tagged), which implements
+change request CR-047. It starts from `1.0.0-rc.7+it.1`, whose text is kept wherever the source is unchanged.
+Local candidate: not tagged, not pushed. Key words as in the source: the twelve rules add 23 DEVE/DEVONO, 3 NON
+DEVE/NON DEVONO and 1 PUÒ/POSSONO, as the English text adds 23 MUST, 3 MUST NOT and 1 MAY.
+
+### Changed
+
+- **§7, §8, §9, §6, §11, §9.1, §12**: the twelve rules of CR-047 translated in the paragraphs where the source
+  puts them: «Un nuovo agente per ogni Work Package» (rules 1, 3, 5), «Fasi e decisioni» (rules 4, 11), «Scheda del
+  Work Package» (rules 2, 7), «Revisione a campione» (rules 6, 7), «Vista del Manager» (rule 12), «Collaudo di
+  accettazione» (rule 9), «Messaggi tra agenti» (rule 10) and the new paragraph «Isolamento dei test» (rule 8).
+- Title block and «Nota alla traduzione»: version 1.0.0-rc.8, December 2026.
+
 ## [1.0.0-rc.7+it.1] - 2026-11-28
 
 Translation of The Eiraman Guide 1.0.0-rc.7 (commit `47b3021`, not tagged), which implements

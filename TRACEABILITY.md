@@ -14,7 +14,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | Row | Guide section | Paragraph |
 |---|---|---|
 | R001 | Title block | The Eiraman Guide |
-| R002 | Title block | Version 1.0.0-rc.7 |
+| R002 | Title block | Version 1.0.0-rc.8 |
 | R003 | Title block | Status |
 | R004 | §0 About this Guide | Normative language |
 | R005 | §0 About this Guide | Values and Guidance |
@@ -399,6 +399,25 @@ Paragraphs added or changed by [RFC 0008](rfcs/0008-ai-manager-proportionate-dis
 | RFC0008-38 | §14 Applicability: classes, levels and the gate | Dialogue with the Human Manager (RFC 0008, N; changes RFC0007-18: through the AI Manager; the Tools attach the risk profile) |
 | RFC0008-39 | §5 3D escalation: Deny, Delegate, Do | Do (RFC 0008, N; changes RFC0005-14: the list goes to the Human Manager through the AI Manager) |
 
+## Rows added by CR-047
+
+Paragraphs added or changed by change request CR-047 in 1.0.0-rc.8. The earlier rows stay as they are. Rows are numbered by the rule of CR-047; each is normative (N).
+
+| Row | Guide section | Paragraph |
+|---|---|---|
+| CR047-01 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 1, N; the Tools add to the order the abstracts of the packages it depends on) |
+| CR047-02 | §9 Commitments and artifacts | Work Package record (CR-047 rule 2, N; dependencies declared, or none declared explicitly) |
+| CR047-03 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 3, N; abstract with fixed fields, checked by the Tools) |
+| CR047-04 | §8 Lifecycle and events | Phases and decisions (CR-047 rule 4, N; abstract at every phase closure) |
+| CR047-05 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (CR-047 rule 5, N; lessons register, not given to roles under hard blinding or independent context) |
+| CR047-06 | §6 Competition and independent verification | Review by samples (CR-047 rule 6, N; criteria before construction, cases with the reviewer, undisclosed cases, negative control) |
+| CR047-07 | §6 Competition and independent verification / §9 Commitments and artifacts | Review by samples; Work Package record (CR-047 rule 7, N; regression set and round limit) |
+| CR047-08 | §11 Environment, execution and agent security | Test isolation (CR-047 rule 8, N; new paragraph) |
+| CR047-09 | §9.1 Test practices | Test types, item Acceptance testing (CR-047 rule 9, N; use judgment goes to the Human Manager early) |
+| CR047-10 | §12 Writing for the Human Manager | Messages between agents (CR-047 rule 10, N; review order with fixed fields) |
+| CR047-11 | §8 Lifecycle and events | Phases and decisions, item Design and planning (CR-047 rule 11, N; staffing check at closure) |
+| CR047-12 | §9 Commitments and artifacts | Manager View (CR-047 rule 12, N; when the AI Manager writes) |
+
 ## Count check
 
 - G rows in the coverage table: **189** (160 in the first draft; 29 rows moved from the Extended Framework by PA-1 C and PA-6 B)
@@ -414,5 +433,7 @@ Paragraphs added or changed by [RFC 0008](rfcs/0008-ai-manager-proportionate-dis
 - Rows added by RFC 0005: **29** (26 normative, 3 descriptive); every normative one has a key word in capitals. The check of these rows was run for 1.0.0-rc.5 by a script written for the release, which finds each paragraph or item by its label and tests the key words. The full coverage check behind the result below was last run for 1.0.0-rc.2 and was not re-run for 1.0.0-rc.3, 1.0.0-rc.4 or 1.0.0-rc.5
 - Rows added by RFC 0006: **4** (1 normative, 3 descriptive); the normative one has key words in capitals and the descriptive ones have none. Checked for 1.0.0-rc.6 by finding each paragraph by its label and testing the key words. The full coverage check behind the result below was last run for 1.0.0-rc.2 and was not re-run for 1.0.0-rc.3 to 1.0.0-rc.6
 - Rows added by RFC 0007: **18** (16 normative, 2 descriptive) and by RFC 0008: **39** (30 normative, 9 descriptive; the descriptive row of the AI Manager carries one normative closing sentence that binds the Tools); every normative one has a key word in capitals and the descriptive ones have none. Checked for 1.0.0-rc.7 by finding each paragraph by its label and testing the key words. The full coverage check was not re-run for 1.0.0-rc.7
+
+- Rows added by CR-047: **12** (12 normative, 0 descriptive); every one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.8 by reading each paragraph; the full coverage check below was not re-run.
 
 Result: **PASS**. G rows in the coverage table equal rows mapped (189 = 189), and every RFC row maps to a paragraph of the Guide. The check is run by a script that reads the coverage table, this table and the Guide, finds each paragraph by its label, and tests the key words.
