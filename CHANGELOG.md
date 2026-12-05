@@ -737,7 +737,7 @@ The method was published before as an Italian specification, numbered 0.1, 0.2 a
 which are not versions of this Guide and were not released from this repository. Their content is
 summarised in [HISTORY.md](HISTORY.md); the text of 0.3 is in [history/](history/).
 
-[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...main
+[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.8...main
 [1.0.0-rc.8]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...v1.0.0-rc.8
 [1.0.0-rc.7]: https://github.com/eiraman/guide/compare/v1.0.0-rc.6...v1.0.0-rc.7
 [1.0.0-rc.6]: https://github.com/eiraman/guide/compare/v1.0.0-rc.5...v1.0.0-rc.6

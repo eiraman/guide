@@ -39,6 +39,12 @@ DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
   Work Package» (rules 2, 7), «Revisione a campione» (rules 6, 7), «Vista del Manager» (rule 12), «Collaudo di
   accettazione» (rule 9), «Messaggi tra agenti» (rule 10) and the new paragraph «Isolamento dei test» (rule 8).
 - Title block and «Nota alla traduzione»: version 1.0.0-rc.8, December 2026.
+- `SOURCE-NOTES.md`, checked row by row against the rc.8 English and Italian texts after CR-047 and CR-048: the
+  source is 1.0.0-rc.8, commit `e626132`, the last commit that changes the English text (was 1.0.0-rc.7, commit
+  `47b3021`); point 18 names 1.0.0-rc.8; point 2 is withdrawn, kept with its number, because §15 «Misurare il
+  metodo» has used SHOULD NOT since 1.0.0-rc.6 (commit `d39ce03`), so the key word is not in the definition
+  only. The quotations of the other 37 points are still verbatim in the sections they name, in both texts,
+  point 4 (§4, the two nearly identical sentences on liability) included; no point is removed or added.
 - **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager (the Manager AI scrive fuori dalla Vista solo su una decisione riservata al Manager umano, alla chiusura di una fase o in caso di incidente; ogni altra questione DEVE andare alla Vista),
   §6 Revisione a campione, §7.1 and §9 on attempts and correction rounds, §7 registro delle lezioni, §8 Design e
   planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» is the DEVE of rule 11, counted in the 24. The note «Nota alla traduzione» and this changelog no longer name the branch.
