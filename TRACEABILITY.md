@@ -259,7 +259,7 @@ Paragraphs added or changed by [RFC 0003](rfcs/0003-critical-review-corrections.
 | RFC0003-20 | §9.1 Test practices | Test types (RFC 0003, N; changes RFC0001-20: the test agent fixes nothing on its own, replaced rule) |
 | RFC0003-21 | §10 Composable architecture | Backbone (RFC 0003, N; replaced rule: first usable path, then the whole Backbone) |
 | RFC0003-22 | §10 Composable architecture | Brain (RFC 0003, N; criteria for trusted and untrusted tasks set by the mandate) |
-| RFC0003-23 | §10 Composable architecture | Component contract (RFC 0003, N; reference to Backbone) |
+| RFC0003-23 | §10 Composable architecture | Component contract (RFC 0003, N; reference to Backbone; CR-048: the closing sentence on the first usable path removed, it is stated in Backbone) |
 | RFC0003-24 | §11 Environment, execution and agent security | Run traceability (RFC 0003, N; role of the agent) |
 | RFC0003-25 | §1 Eiraman definition | Development Environment (RFC 0003, D; Human Manager in place of business owner) |
 | RFC0003-26 | §14 Applicability: classes, levels and the gate | Principle (RFC 0003, N; Human Manager in place of business owner) |
@@ -281,7 +281,7 @@ Paragraphs added or changed by [RFC 0004](rfcs/0004-running-above-qualified-leve
 | RFC0004-05 | §4 Accountabilities | Liability towards third parties (RFC 0004, N; liability for a project run under the organisation's mandate) |
 | RFC0004-06 | §5 3D escalation: Deny, Delegate, Do | Deny (RFC 0004, N; limit for an admitted project and during the wait for the organisation) |
 | RFC0004-07 | §5 3D escalation: Deny, Delegate, Do | Do (RFC 0004, N; changes RFC0003-02: the decision to run above the qualified level) |
-| RFC0004-08 | §14 Applicability: classes, levels and the gate | Applicability gate (RFC 0004, N; changes RFC0003-27: the Security Officer assigns the class; work on test data while the organisation answers) |
+| RFC0004-08 | §14 Applicability: classes, levels and the gate | Applicability gate (RFC 0004, N; changes RFC0003-27: the Security Officer assigns the class; work on test data while the organisation answers; CR-048: the gate refers to Questions for the organisation, where the permission is stated once) |
 | RFC0004-09 | §14 Applicability: classes, levels and the gate | Risk profile (RFC 0004, N; new paragraph) |
 | RFC0004-10 | §14 Applicability: classes, levels and the gate | Treatments (RFC 0004, N; new paragraph) |
 | RFC0004-11 | §14 Applicability: classes, levels and the gate | Questions for the organisation (RFC 0004, N; new paragraph) |
@@ -304,7 +304,7 @@ Paragraphs added or changed by [RFC 0005](rfcs/0005-classification-modes.md) in 
 | RFC0005-09 | §3 Context principles | Some uses are excluded (RFC 0005, N; in the blocking mode only) |
 | RFC0005-10 | §2 Eiraman theory | Management applied to AI (item Scope and risk management) (RFC 0005, D; changes RFC0003-01: levels limit risk or make it known) |
 | RFC0005-11 | §4 Accountabilities | Internal accountability (RFC 0005, N; answer for proceeding in the informative mode) |
-| RFC0005-12 | §4 Accountabilities | Liability towards third parties (RFC 0005, N; changes RFC0004-05: sentence on the informative mode) |
+| RFC0005-12 | §4 Accountabilities | Liability towards third parties (RFC 0005, N; changes RFC0004-05: sentence on the informative mode; CR-048: its first clause, repeated from Internal accountability, removed) |
 | RFC0005-13 | §5 3D escalation: Deny, Delegate, Do | Deny (RFC 0005, N; changes RFC0004-06: the adoption level is enforced in the blocking mode) |
 | RFC0005-14 | §5 3D escalation: Deny, Delegate, Do | Do (RFC 0005, N; changes RFC0004-07: personal data, third parties and class changes in the informative mode) |
 | RFC0005-15 | §9 Commitments and artifacts | Project record (RFC 0005, N; names the classification mode) |
@@ -312,10 +312,10 @@ Paragraphs added or changed by [RFC 0005](rfcs/0005-classification-modes.md) in 
 | RFC0005-17 | §12 Writing for the Human Manager | Third-party evidence pack (RFC 0005, N; mode and Security Report) |
 | RFC0005-18 | §12 Writing for the Human Manager | Security Report (RFC 0005, N; new paragraph) |
 | RFC0005-19 | §13 Role Profiles | Minimum content (item on declared limits) (RFC 0005, N; limits recorded in the informative mode) |
-| RFC0005-20 | §14.2 Moving between levels and classes | Class change (RFC 0005, N; changes RFC0004-03: the Do and the drift budget in the blocking mode only) |
+| RFC0005-20 | §14.2 Moving between levels and classes | Class change (RFC 0005, N; changes RFC0004-03: the Do and the drift budget in the blocking mode only; CR-048: the informative mode refers to E5, where it is stated once) |
 | RFC0005-21 | §4 Accountabilities | Human Manager (item on approvals) (RFC 0005, N; class approved in the blocking mode only) |
 | RFC0005-22 | §8 Lifecycle and events | Phases and decisions (Discovery item) (RFC 0005, N; changes RFC0001-21: class approved in the blocking mode only) |
-| RFC0005-23 | §14 Applicability: classes, levels and the gate | Project classes (RFC 0005, N; a case that fits no class) |
+| RFC0005-23 | §14 Applicability: classes, levels and the gate | Project classes (RFC 0005, N; a case that fits no class; CR-048: it refers to Out of scope in the informative mode, where the rule is stated once) |
 | RFC0005-24 | §5 3D escalation: Deny, Delegate, Do | E5 · Drift budget (RFC 0005, N; changes RFC0003-03: class changes in the informative mode) |
 | RFC0005-25 | §8 Lifecycle and events | Question round (RFC 0005, N; new paragraph) |
 | RFC0005-26 | §8 Lifecycle and events | Gates (RFC 0005, N; changes RFC0003-12: a gate after the question round) |

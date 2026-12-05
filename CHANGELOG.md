@@ -52,8 +52,10 @@ Eighth release candidate, local candidate: not tagged, not pushed. Not yet in fo
 implements change request CR-047, approved by the Human Manager on 5 December 2026, from evidence of a real
 project run on the kit of 1.0.0-rc.7: the context that a closing agent leaves must reach the agents that
 continue, and the build and review loop must converge. The twelve rules of CR-047 extend existing paragraphs;
-none is removed or weakened. RFC 2119 key words in the whole Guide, from 1.0.0-rc.7: MUST 414 → 437, MUST NOT
-75 → 78, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 38 → 39.
+none is removed or weakened. Change request CR-048, an editorial review of the whole Guide for typos and
+repetitions, is applied to the same candidate. RFC 2119 key words in the whole Guide, from 1.0.0-rc.7: MUST
+414 → 427, MUST NOT 75 → 77, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 38 → 37 (the figures of the twelve rules of
+CR-047 alone were 437, 78, 7, 3 and 39).
 
 ### Added
 
@@ -96,10 +98,31 @@ none is removed or weakened. RFC 2119 key words in the whole Guide, from 1.0.0-r
 ### Changed
 
 - Title block and `README.md`: version 1.0.0-rc.8, December 2026.
+- CR-048, typos and wording, no change of meaning: §2 and §7, the *Applicability gate* and the *Business Analyst*
+  take the capitals they have elsewhere; §7, the cross-reference to *Promotion and reduction* loses the
+  guillemets; §15, *Measuring the method*, "do not make up with their own ability for what is missing" becomes
+  "do not make up for what is missing with their own ability". The Italian text is aligned.
+- CR-048, a rule stated twice is now stated once, and the other place refers to it. The key word stays where the
+  rule belongs: §4 *AI Reviewer* and §8 (*Discovery executors and reviewers*, *Convergence*) refer to *Hard
+  blinding* of §7; §7 *The AI Coordinator as Scrum of Scrums* refers to *Wave* of §8; §9 *High Level
+  Architectural View* refers to the Do of §5; §11 *Untrusted tasks* refers to the Agents section; §12
+  *Third-party evidence pack* refers to §14.1; §14 *Principle* and *Project classes* refer to each other and to
+  *Out of scope in the informative mode*; §14 *Applicability gate* refers to *Questions for the organisation*;
+  §14.2 *Class change* refers to E5; §15 *Changing the method* refers to §0.
 
 ### Removed
 
-- Nothing.
+- CR-048, repetitions only; the obligation of each passage remains in the place named: §4 *Liability towards
+  third parties*, the clause that the Human Manager answers for proceeding in the informative mode (it is in
+  *Internal accountability*); §6 *Security and personal data*, the sentence that the level of independence is
+  recorded in every case (it is in *Independence of verification*); §7 *Omniscience*, the sentence that it
+  belongs to the AI Manager only (stated in *Agent blinding*); §10 *Component contract*, the sentence on the
+  first usable path (it is in *Backbone*); §12 *Messages between agents*, the clause "towards people only human
+  language is used" (it follows from the sentence before it).
+- CR-048, key words that went with the passages above, section by section: §6 MUST −1; §8 MUST −2; §9 MUST −1;
+  §11 MUST −1; §12 MUST −1; §14 MUST −2 and MAY −1; §14.2 MUST −2 and MUST NOT −1; §15 MAY −1. In the whole
+  Guide MUST −10, MUST NOT −1, MAY −2 (437, 78, 39 become 427, 77, 37). `TRACEABILITY.md`: the notes of five rows
+  (RFC0003-23, RFC0004-08, RFC0005-12, RFC0005-20, RFC0005-23) say what moved.
 
 ## [1.0.0-rc.7] - 2026-11-28
 
