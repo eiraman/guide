@@ -51,10 +51,10 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 Eighth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
 implements change request CR-047, approved by the Human Manager on 5 December 2026, from evidence of a real
 project run on the kit of 1.0.0-rc.7: the context that a closing agent leaves must reach the agents that
-continue, and the build and review loop must converge. The twelve rules of CR-047 extend existing paragraphs;
-none is removed or weakened. Change request CR-048, an editorial review of the whole Guide for typos and
+continue, and the build and review loop must converge. Eleven of the twelve rules of CR-047 extend existing
+paragraphs and rule 8 adds the paragraph Test isolation (§11); none is removed or weakened. Change request CR-048, an editorial review of the whole Guide for typos and
 repetitions, is applied to the same candidate. RFC 2119 key words in the whole Guide, from 1.0.0-rc.7: MUST
-414 → 427, MUST NOT 75 → 77, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 38 → 37 (the figures of the twelve rules of
+414 → 428, MUST NOT 75 → 77, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 38 → 37 (the figures of the twelve rules of
 CR-047 alone were 437, 78, 7, 3 and 39).
 
 ### Added
@@ -102,13 +102,28 @@ CR-047 alone were 437, 78, 7, 3 and 39).
   take the capitals they have elsewhere; §7, the cross-reference to *Promotion and reduction* loses the
   guillemets; §15, *Measuring the method*, "do not make up with their own ability for what is missing" becomes
   "do not make up for what is missing with their own ability". The Italian text is aligned.
+- CR-048, after the independent review, wording of CR-047 rules that no longer left a gap: §9 *Manager View*, the
+  Tools MUST put every other matter in the Manager View, and the AI Manager writes elsewhere only under its second
+  law for what §4 brings to the Human Manager; §6 *Review by samples*, the undisclosed cases of the reviewer are
+  the hidden part that K5 requires, and the reviewer gives the builder the cause of a rejection; §7.1 and §9, the
+  attempts of Promotion and the correction rounds are two counters, "maximum correction rounds" joins the Work
+  Package record, and exhausted attempts go to the AI Manager as an open choice, as exhausted rounds do; §7 *A new
+  agent for every Work Package*, "including" in place of "that is" for the roles that do not receive the lessons
+  register, which the AI Coordinator passes by reference without being a recipient of its content, and
+  "artifacts" spelled as in §9; §8 *Phases and decisions*, Design and planning MUST close with a staffing check
+  (a key word added: MUST +1); §11 *Test isolation* (Italian), the environment applies a Deny.
+- `README.md`: the status names CR-048 and says the Italian translation is aligned to this candidate.
+  `TRACEABILITY.md`: R011 says twelve transpositions, the number of the list; the notes of the rows whose paragraph
+  lost a sentence to another place carry CR-048 (R026 not changed: its paragraph was not touched).
+- Link block at the foot: `[Unreleased]` compares from v1.0.0-rc.7, and links are added for `[1.0.0-rc.8]` and
+  `[1.0.0-rc.7]` (CR-047).
 - CR-048, a rule stated twice is now stated once, and the other place refers to it. The key word stays where the
   rule belongs: §4 *AI Reviewer* and §8 (*Discovery executors and reviewers*, *Convergence*) refer to *Hard
   blinding* of §7; §7 *The AI Coordinator as Scrum of Scrums* refers to *Wave* of §8; §9 *High Level
   Architectural View* refers to the Do of §5; §11 *Untrusted tasks* refers to the Agents section; §12
-  *Third-party evidence pack* refers to §14.1; §14 *Principle* and *Project classes* refer to each other and to
+  *Third-party evidence pack* refers to §14.1; §14 *Principle* refers to *Project classes* and *Project classes* to
   *Out of scope in the informative mode*; §14 *Applicability gate* refers to *Questions for the organisation*;
-  §14.2 *Class change* refers to E5; §15 *Changing the method* refers to §0.
+  §14.2 *Class change* refers to E5 and the Do list of §5; §15 *Changing the method* refers to §0.
 
 ### Removed
 
@@ -119,9 +134,9 @@ CR-047 alone were 437, 78, 7, 3 and 39).
   belongs to the AI Manager only (stated in *Agent blinding*); §10 *Component contract*, the sentence on the
   first usable path (it is in *Backbone*); §12 *Messages between agents*, the clause "towards people only human
   language is used" (it follows from the sentence before it).
-- CR-048, key words that went with the passages above, section by section: §6 MUST −1; §8 MUST −2; §9 MUST −1;
+- CR-048, key words that went with the passages above, section by section: §6 MUST −1; §8 MUST −1 (−2 for the repetitions, +1 for the staffing check below); §9 MUST −1;
   §11 MUST −1; §12 MUST −1; §14 MUST −2 and MAY −1; §14.2 MUST −2 and MUST NOT −1; §15 MAY −1. In the whole
-  Guide MUST −10, MUST NOT −1, MAY −2 (437, 78, 39 become 427, 77, 37). `TRACEABILITY.md`: the notes of five rows
+  Guide MUST −9, MUST NOT −1, MAY −2 (437, 78, 39 become 428, 77, 37). `TRACEABILITY.md`: the notes of five rows
   (RFC0003-23, RFC0004-08, RFC0005-12, RFC0005-20, RFC0005-23) say what moved.
 
 ## [1.0.0-rc.7] - 2026-11-28

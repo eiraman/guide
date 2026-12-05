@@ -23,7 +23,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R008 | §2 Eiraman theory | Why Eiraman exists |
 | R009 | §1 Eiraman definition | Planning and many models |
 | R010 | §2 Eiraman theory | Management applied to AI |
-| R011 | §2 Eiraman theory | Management applied to AI (list of nine transpositions) |
+| R011 | §2 Eiraman theory | Management applied to AI (list of twelve transpositions; CR-048 checked the count against the Guide) |
 | R012 | §1 Eiraman definition | Method |
 | R013a | §1 Eiraman definition | Development Environment |
 | R013b | §1 Eiraman definition | Local and external boundary |
@@ -70,7 +70,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R057 | §6 Competition and independent verification | K8 · High divergence |
 | R058 | §6 Competition and independent verification | K9 · Recurring divergence |
 | R059 | §6 Competition and independent verification | Independence of verification |
-| R060 | §6 Competition and independent verification | Security and personal data (PA-6 B) |
+| R060 | §6 Competition and independent verification | Security and personal data (PA-6 B; CR-048: the sentence that the level of independence is recorded in every case removed; it is in Independence of verification) |
 | R061 | §7 AI Squads and Digital Seniority | Role tiers |
 | R062 | §7 AI Squads and Digital Seniority | Role tiers (High, Middle, Low tier items) |
 | R064 | §6 Competition and independent verification | Independence of verification (SHOULD sentence; consolidated with R059) |
@@ -86,7 +86,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R075 | §7 AI Squads and Digital Seniority | No Sprints or human timeboxes |
 | R076 | §7 AI Squads and Digital Seniority | One team per Work Package; One AI Scrum Master per team; Shared context, except for the unit tester |
 | R077a | §7 AI Squads and Digital Seniority | Competing teams |
-| R078 | §7 AI Squads and Digital Seniority | The AI Coordinator as Scrum of Scrums |
+| R078 | §7 AI Squads and Digital Seniority | The AI Coordinator as Scrum of Scrums (CR-048: the closure of a Wave refers to §8 Wave, where the rule is stated) |
 | R079 | §7 AI Squads and Digital Seniority | Retrospective |
 | R080 | §7 AI Squads and Digital Seniority | Tolerance (Decision change consolidated with R038) |
 | R081 | §7 AI Squads and Digital Seniority | Flexible Decisions |
@@ -140,7 +140,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R126 | §11 Environment, execution and agent security | Resumption |
 | R127a | §11 Environment, execution and agent security | Security Risk Posture |
 | R128 | §11 Environment, execution and agent security | Agents section |
-| R129 | §11 Environment, execution and agent security | Untrusted tasks |
+| R129 | §11 Environment, execution and agent security | Untrusted tasks (CR-048: the Do for an irreversible action is stated in the Agents section, which this paragraph refers to) |
 | R130 | §11 Environment, execution and agent security | Hostile-input test |
 | R131 | §11 Environment, execution and agent security | Run traceability |
 | R132 | §11 Environment, execution and agent security | Data classes per provider |
@@ -156,12 +156,12 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R142 | §14.1 Requirements per adoption level | Release documents (last sentence) |
 | R143 | §12 Writing for the Human Manager | Bad news first |
 | R144 | §12 Writing for the Human Manager | Completeness check |
-| R145 | §12 Writing for the Human Manager | Third-party evidence pack |
+| R145 | §12 Writing for the Human Manager | Third-party evidence pack (CR-048: the pack at level 2 is required in §14.1 Level 2 · Method, which §12 refers to) |
 | R146 | §12 Writing for the Human Manager | Qualified templates |
 | R147 | §14.1 Requirements per adoption level | Release documents |
 | R149 | §12 Writing for the Human Manager | Cost report |
 | R150 | §12 Writing for the Human Manager | Percentages |
-| R152a | §9 Commitments and artifacts | High Level Architectural View |
+| R152a | §9 Commitments and artifacts | High Level Architectural View (CR-048: the Do for a change that adds an external service is stated in §5 Do, which §9 refers to) |
 | R155 | §9 Commitments and artifacts | Product Backlog (consolidated with R122) |
 | R157 | §9 Commitments and artifacts | Log Tracker |
 | R159 | §9 Commitments and artifacts | Shape of control artifacts |
@@ -172,7 +172,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R166 | §13 Role Profiles | Minimum content (item 5) |
 | R167 | §13 Role Profiles | Minimum content (item 6) |
 | R175 | §13 Role Profiles | Publication |
-| R184 | §14 Applicability: classes, levels and the gate | Principle |
+| R184 | §14 Applicability: classes, levels and the gate | Principle (CR-048: every project has a class: the rule is stated in Project classes, which this paragraph refers to) |
 | R185 | §14 Applicability: classes, levels and the gate | Project classes |
 | R186a | §14 Applicability: classes, levels and the gate | Out of scope at any level |
 | R187 | §14 Applicability: classes, levels and the gate | Applicability gate |
@@ -189,7 +189,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | R199 | §14.1 Requirements per adoption level | Level 2 · Evidence |
 | R200 | §14.2 Moving between levels and classes | Moving up |
 | R201 | §14.2 Moving between levels and classes | Automatic downgrade |
-| R202 | §14.2 Moving between levels and classes | Class change |
+| R202 | §14.2 Moving between levels and classes | Class change (CR-048: the informative mode refers to E5 and the Do list of §5, where it is stated once) |
 | R207 | §9 Commitments and artifacts | Project record |
 | R208 | §9 Commitments and artifacts | Two links |
 | R209 | §15 Conformance, partial application and feedback | Partial application |
@@ -210,7 +210,7 @@ Paragraphs added or changed by [RFC 0001](rfcs/0001-context-blinding-discovery.m
 | Row | Guide section | Paragraph |
 |---|---|---|
 | RFC0001-01 | §3 Context principles | Context Consistency and Independence (RFC 0001, N; with the opening sentence, now "Four principles") |
-| RFC0001-02 | §4 Accountabilities | AI Reviewer (RFC 0001, N; extends R026, which is unchanged) |
+| RFC0001-02 | §4 Accountabilities | AI Reviewer (RFC 0001, N; extends R026, which is unchanged; CR-048: hard blinding of the AI Reviewer is stated in §7 Hard blinding, which §4 refers to) |
 | RFC0001-03 | §4 Accountabilities | Suggestions of the AI Reviewer (RFC 0001, N) |
 | RFC0001-04 | §7 AI Squads and Digital Seniority | A new agent for every Work Package (RFC 0001, N; Work Package handover abstract) |
 | RFC0001-05 | §7 AI Squads and Digital Seniority | Shared context, except for the unit tester (RFC 0001, N; changes R076: shared context within one Work Package) |
@@ -220,8 +220,8 @@ Paragraphs added or changed by [RFC 0001](rfcs/0001-context-blinding-discovery.m
 | RFC0001-09 | §8 Lifecycle and events | Discovery at every start (RFC 0001, N) |
 | RFC0001-10 | §8 Lifecycle and events | Discovery group (RFC 0001, N) |
 | RFC0001-11 | §8 Lifecycle and events | Business Analyst and User Personas (RFC 0001, N; PA-7 kept) |
-| RFC0001-12 | §8 Lifecycle and events | Discovery executors and reviewers (RFC 0001, N) |
-| RFC0001-13 | §8 Lifecycle and events | Convergence (RFC 0001, N; replaces the rule of R097, keeps R098) |
+| RFC0001-12 | §8 Lifecycle and events | Discovery executors and reviewers (RFC 0001, N; CR-048: the hard-blinding requirement of the reviewers is stated in §7 Hard blinding, which §8 refers to) |
+| RFC0001-13 | §8 Lifecycle and events | Convergence (RFC 0001, N; replaces the rule of R097, keeps R098; CR-048: the judge's hard blinding is stated in §7 Hard blinding, which §8 refers to) |
 | RFC0001-14 | §8 Lifecycle and events | Discovery report (RFC 0001, N) |
 | RFC0001-15 | §8 Lifecycle and events | Design and planning as a Work Package (RFC 0001, N) |
 | RFC0001-16 | §8.1 Phase playbooks | Who works in each phase (RFC 0001, D; changes R090b: Discovery and Design and planning items) |
@@ -249,12 +249,12 @@ Paragraphs added or changed by [RFC 0003](rfcs/0003-critical-review-corrections.
 | RFC0003-10 | §7.1 Digital Seniority catalogue | Team participation (RFC 0003, N; tasks of different levels to different agents) |
 | RFC0003-11 | §7.1 Digital Seniority catalogue | Promotion and reduction (RFC 0003, N; promotion at the first failure outside the catalogue; unchanged quality defined) |
 | RFC0003-12 | §8 Lifecycle and events | Gates (RFC 0003, N; set by the AI Coordinator) |
-| RFC0003-13 | §8 Lifecycle and events | Convergence (RFC 0003, N; changes RFC0001-13: K1 judge after the Discovery reviewers) |
+| RFC0003-13 | §8 Lifecycle and events | Convergence (RFC 0003, N; changes RFC0001-13: K1 judge after the Discovery reviewers; CR-048: the judge's hard blinding is stated in §7 Hard blinding, which §8 refers to) |
 | RFC0003-14 | §8 Lifecycle and events | Governance cycle (RFC 0003, N; governance share and share of tasks outside the catalogue) |
 | RFC0003-15 | §8.1 Phase playbooks | Discovery procedure (RFC 0003, D; changes RFC0001-18: step Judge) |
 | RFC0003-16 | §9 Commitments and artifacts | Risk Log (RFC 0003, D; new paragraph) |
 | RFC0003-17 | §9 Commitments and artifacts | Manager View (RFC 0003, D; new paragraph) |
-| RFC0003-18 | §9 Commitments and artifacts | High Level Architectural View (RFC 0003, N; reference to §5) |
+| RFC0003-18 | §9 Commitments and artifacts | High Level Architectural View (RFC 0003, N; reference to §5; CR-048: the Do for a change that adds an external service is stated in §5 Do, which §9 refers to) |
 | RFC0003-19 | §9.1 Test practices | Test levels (RFC 0003, D; security and performance testing proportionate to the risk) |
 | RFC0003-20 | §9.1 Test practices | Test types (RFC 0003, N; changes RFC0001-20: the test agent fixes nothing on its own, replaced rule) |
 | RFC0003-21 | §10 Composable architecture | Backbone (RFC 0003, N; replaced rule: first usable path, then the whole Backbone) |
@@ -294,7 +294,7 @@ Paragraphs added or changed by [RFC 0005](rfcs/0005-classification-modes.md) in 
 | Row | Guide section | Paragraph |
 |---|---|---|
 | RFC0005-01 | §14 Applicability: classes, levels and the gate | Classification mode (RFC 0005, N; new paragraph) |
-| RFC0005-02 | §14 Applicability: classes, levels and the gate | Principle (RFC 0005, N; changes RFC0004-01: the class stops a project in the blocking mode only) |
+| RFC0005-02 | §14 Applicability: classes, levels and the gate | Principle (RFC 0005, N; changes RFC0004-01: the class stops a project in the blocking mode only; CR-048: every project has a class: the rule is stated in Project classes, which this paragraph refers to) |
 | RFC0005-03 | §14 Applicability: classes, levels and the gate | Deliverables (RFC 0005, N; the example holds in the blocking mode; class recorded in the informative mode) |
 | RFC0005-04 | §14 Applicability: classes, levels and the gate | Out of scope at any level (RFC 0005, N; the exclusion holds in the blocking mode) |
 | RFC0005-05 | §14 Applicability: classes, levels and the gate | Out of scope in the informative mode (RFC 0005, N; new paragraph) |
@@ -309,7 +309,7 @@ Paragraphs added or changed by [RFC 0005](rfcs/0005-classification-modes.md) in 
 | RFC0005-14 | §5 3D escalation: Deny, Delegate, Do | Do (RFC 0005, N; changes RFC0004-07: personal data, third parties and class changes in the informative mode) |
 | RFC0005-15 | §9 Commitments and artifacts | Project record (RFC 0005, N; names the classification mode) |
 | RFC0005-16 | §12 Writing for the Human Manager | Three layers of documentation (item Managerial) (RFC 0005, N; the Security Report in the informative mode) |
-| RFC0005-17 | §12 Writing for the Human Manager | Third-party evidence pack (RFC 0005, N; mode and Security Report) |
+| RFC0005-17 | §12 Writing for the Human Manager | Third-party evidence pack (RFC 0005, N; mode and Security Report; CR-048: the pack at level 2 is required in §14.1 Level 2 · Method, which §12 refers to) |
 | RFC0005-18 | §12 Writing for the Human Manager | Security Report (RFC 0005, N; new paragraph) |
 | RFC0005-19 | §13 Role Profiles | Minimum content (item on declared limits) (RFC 0005, N; limits recorded in the informative mode) |
 | RFC0005-20 | §14.2 Moving between levels and classes | Class change (RFC 0005, N; changes RFC0004-03: the Do and the drift budget in the blocking mode only; CR-048: the informative mode refers to E5, where it is stated once) |
@@ -339,7 +339,7 @@ Paragraphs added or changed by [RFC 0007](rfcs/0007-digital-seniority-pyramid.md
 | RFC0007-01 | §2 Eiraman theory | Management applied to AI (items Organisation and seniority, Acceptance sampling) (RFC 0007, D; pyramid; review by samples among the practices) |
 | RFC0007-02 | §2 Eiraman theory | Four differences between people and machines (items Agents' time, Communication between agents) (RFC 0007, N; two new differences; agents write in the dialect) |
 | RFC0007-03 | §4 Accountabilities | AI Coordinator (RFC 0007, N; runs at the base; coordination is a procedure computed by the Tools) |
-| RFC0007-04 | §4 Accountabilities | AI Reviewer (RFC 0007, N; started before the phase it watches, at events and on samples; an obligation narrowed) |
+| RFC0007-04 | §4 Accountabilities | AI Reviewer (RFC 0007, N; started before the phase it watches, at events and on samples; an obligation narrowed; CR-048: hard blinding of the AI Reviewer is stated in §7 Hard blinding, which §4 refers to) |
 | RFC0007-05 | §6 Competition and independent verification | Seniority of the verifier (RFC 0007, N; one SD level above; the highest level verified by the Human Manager or another provider) |
 | RFC0007-06 | §6 Competition and independent verification | Review by samples (RFC 0007, N; new paragraph) |
 | RFC0007-07 | §7 AI Squads and Digital Seniority | Role tiers (RFC 0007, N; pyramid; reviewers one level above) |
@@ -376,7 +376,7 @@ Paragraphs added or changed by [RFC 0008](rfcs/0008-ai-manager-proportionate-dis
 | RFC0008-15 | §7 AI Squads and Digital Seniority | Role tiers (item Top) (RFC 0008, N; changes RFC0007-07: the AI Manager) |
 | RFC0008-16 | §7 AI Squads and Digital Seniority | Digital Seniority (SD table, SD4) (RFC 0008, D; changes RFC0007-09: the AI Manager) |
 | RFC0008-17 | §7 AI Squads and Digital Seniority | Agent blinding (RFC 0008, D; three positions) |
-| RFC0008-18 | §7 AI Squads and Digital Seniority | Omniscience (RFC 0008, D; new paragraph, descriptive under D-041-H) |
+| RFC0008-18 | §7 AI Squads and Digital Seniority | Omniscience (RFC 0008, D; new paragraph, descriptive under D-041-H; CR-048: the sentence that omniscience belongs to the AI Manager only removed; it is in Agent blinding) |
 | RFC0008-19 | §7 AI Squads and Digital Seniority | Retrospective (RFC 0008, N; proposals to the AI Manager as open choices) |
 | RFC0008-20 | §7 AI Squads and Digital Seniority | Tolerance (RFC 0008, N; decided by the AI Manager; its key word becomes descriptive) |
 | RFC0008-21 | §7.1 Digital Seniority catalogue | Promotion and reduction (RFC 0008, N; changes RFC0007-13: open choices decided by the AI Manager; the cap a value of the mandate) |
