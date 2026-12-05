@@ -25,9 +25,9 @@ the `guide` repository.
 
 ## [1.0.0-rc.8+it.1] - 2026-12-05
 
-Translation of The Eiraman Guide 1.0.0-rc.8 (local candidate, not tagged), which implements
+Translation of The Eiraman Guide 1.0.0-rc.8 (commit `e626132`), which implements
 change request CR-047. It starts from `1.0.0-rc.7+it.1`, whose text is kept wherever the source is unchanged.
-Local candidate: not tagged, not pushed. Key words as in the source: the twelve rules add 24 DEVE/DEVONO, 3 NON
+Key words as in the source: the twelve rules add 24 DEVE/DEVONO, 3 NON
 DEVE/NON DEVONO and 1 PUÒ/POSSONO, as the English text adds 24 MUST, 3 MUST NOT and 1 MAY (the 24th is the staffing check of rule 11, made normative at the independent review). With CR-048 (editorial review of the Guide, same
 candidate) the totals are 428 DEVE/DEVONO, 77 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON DOVREBBE/NON
 DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.

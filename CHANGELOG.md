@@ -48,7 +48,7 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 
 ## [1.0.0-rc.8] - 2026-12-05
 
-Eighth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
+Eighth release candidate. Not yet in force and **not measured**. It
 implements change request CR-047, approved by the Human Manager on 5 December 2026, from evidence of a real
 project run on the kit of 1.0.0-rc.7: the context that a closing agent leaves must reach the agents that
 continue, and the build and review loop must converge. Eleven of the twelve rules of CR-047 extend existing
@@ -141,7 +141,7 @@ MUST of the staffing check of rule 11, made normative at the independent review)
 - `README.md`: the status names CR-048 and says the Italian translation is aligned to this candidate.
   `TRACEABILITY.md`: R011 says twelve transpositions, the number of the list; the notes of the rows whose paragraph
   lost a sentence to another place carry CR-048 (R026 not changed: its paragraph was not touched).
-- Link block at the foot: `[Unreleased]` compares from v1.0.0-rc.7, and links are added for `[1.0.0-rc.8]` and
+- Link block at the foot: `[Unreleased]` compares from v1.0.0-rc.8, and links are added for `[1.0.0-rc.8]` and
   `[1.0.0-rc.7]` (CR-047).
 - CR-048, a rule stated twice is now stated once, and the other place refers to it. The key word stays where the
   rule belongs: §4 *AI Reviewer* and §8 (*Discovery executors and reviewers*, *Convergence*) refer to *Hard
