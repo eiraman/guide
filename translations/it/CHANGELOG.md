@@ -27,8 +27,8 @@ the `guide` repository.
 
 Translation of The Eiraman Guide 1.0.0-rc.8 (local candidate, not tagged), which implements
 change request CR-047. It starts from `1.0.0-rc.7+it.1`, whose text is kept wherever the source is unchanged.
-Local candidate: not tagged, not pushed. Key words as in the source: the twelve rules add 23 DEVE/DEVONO, 3 NON
-DEVE/NON DEVONO and 1 PUÒ/POSSONO, as the English text adds 23 MUST, 3 MUST NOT and 1 MAY. With CR-048 (editorial review of the Guide, same
+Local candidate: not tagged, not pushed. Key words as in the source: the twelve rules add 24 DEVE/DEVONO, 3 NON
+DEVE/NON DEVONO and 1 PUÒ/POSSONO, as the English text adds 24 MUST, 3 MUST NOT and 1 MAY (the 24th is the staffing check of rule 11, made normative at the independent review). With CR-048 (editorial review of the Guide, same
 candidate) the totals are 428 DEVE/DEVONO, 77 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON DOVREBBE/NON
 DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
 
@@ -39,13 +39,13 @@ DOVREBBERO and 37 PUÒ/POSSONO, the same as the source section by section.
   Work Package» (rules 2, 7), «Revisione a campione» (rules 6, 7), «Vista del Manager» (rule 12), «Collaudo di
   accettazione» (rule 9), «Messaggi tra agenti» (rule 10) and the new paragraph «Isolamento dei test» (rule 8).
 - Title block and «Nota alla traduzione»: version 1.0.0-rc.8, December 2026.
-- **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager,
+- **CR-048, after the independent review**: the rewordings of the source are translated (§9 Vista del Manager (the Manager AI scrive fuori dalla Vista solo su una decisione riservata al Manager umano, alla chiusura di una fase o in caso di incidente; gli Strumenti instradano ogni altra questione alla Vista),
   §6 Revisione a campione, §7.1 and §9 on attempts and correction rounds, §7 registro delle lezioni, §8 Design e
-  planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» adds
-  one DEVE. The note «Nota alla traduzione» and this changelog no longer name the branch.
+  planning, §11 Isolamento dei test with «applicare un Deny all'avvio»); «Design e planning DEVE chiudersi» is the DEVE of rule 11, counted in the 24. The note «Nota alla traduzione» and this changelog no longer name the branch.
 - **CR-048, aligned with the source**: the repetitions removed and the typos fixed in the English text are removed
   and fixed in the same places, with the same key words (§4, §6, §7, §8, §9, §10, §11, §12, §14, §14.2, §15); the
-  Italian text takes the capitals of «gate di applicabilità» in §2. The version of the translation is not changed.
+  Italian text takes the capitals of «gate di applicabilità» in §2.
+- **CR-048, references**: «Hard blinding» by paragraph name in §7 «Un nuovo agente per ogni Work Package», and in §7.1 the only reference to §9 is to the correction cycles, as in the source. The version of the translation is not changed.
 
 ## [1.0.0-rc.7+it.1] - 2026-11-28
 

@@ -312,7 +312,7 @@ Paragraphs added or changed by [RFC 0005](rfcs/0005-classification-modes.md) in 
 | RFC0005-17 | §12 Writing for the Human Manager | Third-party evidence pack (RFC 0005, N; mode and Security Report; CR-048: the pack at level 2 is required in §14.1 Level 2 · Method, which §12 refers to) |
 | RFC0005-18 | §12 Writing for the Human Manager | Security Report (RFC 0005, N; new paragraph) |
 | RFC0005-19 | §13 Role Profiles | Minimum content (item on declared limits) (RFC 0005, N; limits recorded in the informative mode) |
-| RFC0005-20 | §14.2 Moving between levels and classes | Class change (RFC 0005, N; changes RFC0004-03: the Do and the drift budget in the blocking mode only; CR-048: the informative mode refers to E5, where it is stated once) |
+| RFC0005-20 | §14.2 Moving between levels and classes | Class change (RFC 0005, N; changes RFC0004-03: the Do and the drift budget in the blocking mode only; CR-048: the informative mode refers to E5 and the Do list of §5, where it is stated once) |
 | RFC0005-21 | §4 Accountabilities | Human Manager (item on approvals) (RFC 0005, N; class approved in the blocking mode only) |
 | RFC0005-22 | §8 Lifecycle and events | Phases and decisions (Discovery item) (RFC 0005, N; changes RFC0001-21: class approved in the blocking mode only) |
 | RFC0005-23 | §14 Applicability: classes, levels and the gate | Project classes (RFC 0005, N; a case that fits no class; CR-048: it refers to Out of scope in the informative mode, where the rule is stated once) |
