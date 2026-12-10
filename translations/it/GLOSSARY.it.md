@@ -204,6 +204,12 @@ I nomi dei gruppi di lavoro restano come nei documenti di comunità: DevSecOps &
 | regression (to pass) | test di regressione | N |
 | regression set | insieme di regressione | P |
 | lessons register | registro delle lezioni | P |
+| class of severity (blocking, mandatory, optional) | classe di gravità (bloccante, mandatorio, facoltativo) | N |
+| triage of findings | triage dei rilievi | N |
+| deferred findings | rilievi rimandati | N |
+| dependency map | mappa delle dipendenze | N |
+| list of impacts | elenco degli impatti | N |
+| completeness and consistency check | verifica di completezza e coerenza | N (distinto da «controllo di completezza», §12) |
 | compute | capacità di calcolo | S |
 
 ## 8. Applicabilità e sicurezza
