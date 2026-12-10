@@ -14,7 +14,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | Row | Guide section | Paragraph |
 |---|---|---|
 | R001 | Title block | The Eiraman Guide |
-| R002 | Title block | Version 1.0.0-rc.8 |
+| R002 | Title block | Version 1.0.0-rc.9 |
 | R003 | Title block | Status |
 | R004 | §0 About this Guide | Normative language |
 | R005 | §0 About this Guide | Values and Guidance |
@@ -418,6 +418,20 @@ Paragraphs added or changed by change request CR-047 in 1.0.0-rc.8. The earlier 
 | CR047-11 | §8 Lifecycle and events | Phases and decisions, item Design and planning (CR-047 rule 11, N; staffing check at closure) |
 | CR047-12 | §9 Commitments and artifacts | Manager View (CR-047 rule 12, N; when the AI Manager writes; every other matter goes to the Manager View) |
 
+## Rows added by CR-057 and CR-058
+
+Paragraphs added or changed by change requests CR-057 and CR-058 in 1.0.0-rc.9 ([RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md)). The earlier rows stay as they are. Rows are numbered by change request; each is normative (N) unless marked descriptive (D).
+
+| Row | Guide section | Paragraph |
+|---|---|---|
+| CR057-01 | §4 Accountabilities | Triage of findings (CR-057, N; new paragraph: one report, four choices, record, no automatic correction round, limits of the first law) |
+| CR057-02 | §6 Competition and independent verification | Classes of severity (CR-057, N; new paragraph) |
+| CR057-03 | §9 Commitments and artifacts | Deferred findings (CR-057, N; new paragraph; the list is visible in the Manager View) |
+| CR057-04 | §9 Commitments and artifacts | Definition of done (CR-057, N; a finding deferred or ignored does not keep the package open) |
+| CR058-01 | §9 Commitments and artifacts | Dependency map (CR-058, N; new paragraph: map, update with the code, list of impacts, completeness and consistency check) |
+| CR058-02 | §4 Accountabilities | AI Coordinator (CR-058, N; two new duties: list of impacts before opening, check before closing) |
+| CR058-03 | §8 Lifecycle and events / §8.1 Phase playbooks | Phases and decisions, item Design and planning; Design and planning (CR-058, D; the dependency map is among the products of Design and planning) |
+
 ## Count check
 
 - G rows in the coverage table: **189** (160 in the first draft; 29 rows moved from the Extended Framework by PA-1 C and PA-6 B)
@@ -435,5 +449,7 @@ Paragraphs added or changed by change request CR-047 in 1.0.0-rc.8. The earlier 
 - Rows added by RFC 0007: **18** (16 normative, 2 descriptive) and by RFC 0008: **39** (30 normative, 9 descriptive; the descriptive row of the AI Manager carries one normative closing sentence that binds the Tools); every normative one has a key word in capitals and the descriptive ones have none. Checked for 1.0.0-rc.7 by finding each paragraph by its label and testing the key words. The full coverage check was not re-run for 1.0.0-rc.7
 
 - Rows added by CR-047: **12** (12 normative, 0 descriptive); every one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.8 by reading each paragraph; the full coverage check below was not re-run.
+
+- Rows added by CR-057 and CR-058: **7** (6 normative, 1 descriptive); every normative one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
 
 Result: **PASS**. G rows in the coverage table equal rows mapped (189 = 189), and every RFC row maps to a paragraph of the Guide. The check is run by a script that reads the coverage table, this table and the Guide, finds each paragraph by its label, and tests the key words.

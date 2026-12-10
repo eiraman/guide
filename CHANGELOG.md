@@ -46,6 +46,59 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
   2026-11-27, with no change to the text; the "Not verified" point is closed under D-IT-1 (CR-032). The Guide version and the
   translation version are unchanged, and nothing is tagged (VERSIONING §1, notes).
 
+## [1.0.0-rc.9] - 2026-12-10
+
+Ninth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
+implements change requests CR-057 (triage of review findings by the AI Manager) and CR-058 (dependency map and
+completeness and consistency check), described in [RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md).
+Obligations are added and none is removed or weakened, so the change is MINOR in the sense of VERSIONING. RFC 2119
+key words in the whole Guide, from 1.0.0-rc.8: MUST 428 → 449, MUST NOT 77 → 80, SHOULD 7 → 7, SHOULD NOT 3 → 3,
+MAY 37 → 37 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST and +1 MUST NOT).
+
+### Added
+
+- §4, *Triage of findings* (new paragraph, CR-057, decisions D-057-1, D-057-2, D-057-5): for each candidate the AI
+  Coordinator MUST deliver to the AI Manager one report only, with the findings classified in three classes of
+  severity; the AI Manager MUST sort every finding, under its laws, into one of four choices (bring it to the Human
+  Manager, have it executed now, defer it to the next version, ignore it); for a costly mandatory finding it MUST
+  estimate the cost and choose among executing, deferring and bringing it to the Human Manager; every choice MUST be
+  recorded with the law applied and the reason; a new round of correction MUST start only for the findings chosen
+  to be executed. The limits of the first law stay: what was asked, the spending cap and the security chosen are
+  not deferred or ignored, and a wrong outcome of a security control is repeated. No rule makes the Human Manager
+  see the product at a fixed moment: the Human Manager excluded it.
+- §6, *Classes of severity* (new paragraph, CR-057, D-057-1): the report of an independent review MUST give every
+  finding one of the classes blocking, mandatory and optional; the class is the severity of the finding, not the
+  type of the defect; the reviewer MUST also check the outcome of the completeness and consistency check.
+- §9, *Deferred findings* (new paragraph, CR-057, D-057-3): the findings the AI Manager defers MUST enter a list for
+  the next version, with class, law applied and reason, visible to the Human Manager in the Manager View.
+- §9, *Dependency map* (new paragraph, CR-058, D-058-1 to D-058-4): the project MUST keep a versioned map of what
+  each component uses and what uses it; Design and planning MUST produce it; construction MUST update it with the
+  code, in the same candidate as the package that changes a dependency; before opening a package that changes
+  something the AI Coordinator MUST derive from it the list of impacts and put it in the work order of the builder,
+  and before closing it MUST run the completeness and consistency check (every item treated, none left in the old
+  form); the outcome goes into the report for the AI Manager and the reviewer MUST check it.
+- §4, *AI Coordinator*: the new duty on the list of impacts and the check, and the report of the candidate; §4, *AI
+  Manager*: the new item on sorting the findings.
+- `rfcs/0009-triage-of-findings-dependency-map.md`, state draft, and its row in `rfcs/README.md`.
+- `TRACEABILITY.md`: rows CR057-01 to CR057-04 and CR058-01 to CR058-03.
+- `translations/it/`: the Italian text carries the same rules, version `1.0.0-rc.9+it.1`.
+
+### Changed
+
+- Title block, `README.md` and `TRACEABILITY.md` (R002): version 1.0.0-rc.9, December 2026.
+- §9, *Definition of done*: a finding that the AI Manager defers or ignores in the triage does not keep the package
+  open; the choice is recorded (CR-057). *Dissent or missing proof* is not changed.
+- §9, *Manager View*: it also carries the list of deferred findings (CR-057, D-057-3).
+- §8, *Phases and decisions* (Design and planning) and §8.1, *Design and planning*: the dependency map is among
+  the products of Design and planning (CR-058, D-058-1).
+- §12, *Three layers of documentation* (operational layer) and §14.1, *Operational documents*: the dependency map
+  joins the operational documents (CR-058).
+- Link block at the foot: `[1.0.0-rc.9]` is added and `[Unreleased]` compares from v1.0.0-rc.9.
+
+### Removed
+
+- Nothing.
+
 ## [1.0.0-rc.8] - 2026-12-05
 
 Eighth release candidate. Not yet in force and **not measured**. It
@@ -737,7 +790,8 @@ The method was published before as an Italian specification, numbered 0.1, 0.2 a
 which are not versions of this Guide and were not released from this repository. Their content is
 summarised in [HISTORY.md](HISTORY.md); the text of 0.3 is in [history/](history/).
 
-[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.8...main
+[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.9...main
+[1.0.0-rc.9]: https://github.com/eiraman/guide/compare/v1.0.0-rc.8...v1.0.0-rc.9
 [1.0.0-rc.8]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...v1.0.0-rc.8
 [1.0.0-rc.7]: https://github.com/eiraman/guide/compare/v1.0.0-rc.6...v1.0.0-rc.7
 [1.0.0-rc.6]: https://github.com/eiraman/guide/compare/v1.0.0-rc.5...v1.0.0-rc.6
