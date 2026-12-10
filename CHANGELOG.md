@@ -51,9 +51,9 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 Ninth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
 implements change requests CR-057 (triage of review findings by the AI Manager) and CR-058 (dependency map and
 completeness and consistency check), described in [RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md).
-Obligations are added and none is removed or weakened, so the change is MINOR in the sense of VERSIONING. RFC 2119
+Obligations are added, and the closing rules of §9 and §6 gain an explicit exception (see Changed), by decision of the Human Manager («Sì, con registrazione»); the change is MINOR in the sense of VERSIONING. RFC 2119
 key words in the whole Guide, from 1.0.0-rc.8: MUST 428 → 449, MUST NOT 77 → 80, SHOULD 7 → 7, SHOULD NOT 3 → 3,
-MAY 37 → 37 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST and +1 MUST NOT).
+MAY 37 → 38 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST, +1 MUST NOT and +1 MAY).
 
 ### Added
 
@@ -68,7 +68,7 @@ MAY 37 → 37 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST and +1 MUS
   see the product at a fixed moment: the Human Manager excluded it.
 - §6, *Classes of severity* (new paragraph, CR-057, D-057-1): the report of an independent review MUST give every
   finding one of the classes blocking, mandatory and optional; the class is the severity of the finding, not the
-  type of the defect; the reviewer MUST also check the outcome of the completeness and consistency check.
+  type of the defect; when the package is reviewed, the reviewer MUST also check the outcome of the completeness and consistency check.
 - §9, *Deferred findings* (new paragraph, CR-057, D-057-3): the findings the AI Manager defers MUST enter a list for
   the next version, with class, law applied and reason, visible to the Human Manager in the Manager View.
 - §9, *Dependency map* (new paragraph, CR-058, D-058-1 to D-058-4): the project MUST keep a versioned map of what
@@ -76,18 +76,25 @@ MAY 37 → 37 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST and +1 MUS
   code, in the same candidate as the package that changes a dependency; before opening a package that changes
   something the AI Coordinator MUST derive from it the list of impacts and put it in the work order of the builder,
   and before closing it MUST run the completeness and consistency check (every item treated, none left in the old
-  form); the outcome goes into the report for the AI Manager and the reviewer MUST check it.
+  form); the outcome goes into the report for the AI Manager and, when the package is reviewed, the reviewer MUST check it.
 - §4, *AI Coordinator*: the new duty on the list of impacts and the check, and the report of the candidate; §4, *AI
   Manager*: the new item on sorting the findings.
 - `rfcs/0009-triage-of-findings-dependency-map.md`, state draft, and its row in `rfcs/README.md`.
-- `TRACEABILITY.md`: rows CR057-01 to CR057-04 and CR058-01 to CR058-03.
+- `TRACEABILITY.md`: rows CR057-01 to CR057-08 and CR058-01 to CR058-05.
 - `translations/it/`: the Italian text carries the same rules, version `1.0.0-rc.9+it.1`.
 
 ### Changed
 
 - Title block, `README.md` and `TRACEABILITY.md` (R002): version 1.0.0-rc.9, December 2026.
-- §9, *Definition of done*: a finding that the AI Manager defers or ignores in the triage does not keep the package
-  open; the choice is recorded (CR-057). *Dissent or missing proof* is not changed.
+- §9, *Definition of done*, *Dissent or missing proof* and §6, *Review by samples* (permanent check): the closing rules
+  have an explicit exception (CR-057, decision «Sì, con registrazione»). The AI Manager MAY have a package closed
+  with a finding it defers or ignores in the triage, a mandatory check not passed included, only by recording the
+  choice with the law applied and the reason; the choice is not dissent, and the finding stays readable (attached
+  report; list of deferred findings). The limits stay: what changes what was asked, the spending cap or the
+  security chosen goes to the Human Manager, a wrong outcome of a security control is repeated, and in the blocking
+  mode the rules of §14 cannot be waived this way. A deferred defect becomes a permanent check when corrected, an
+  ignored one does not. This weakens the rule that a package closes only with the mandatory checks passed, by
+  decision; *Dissent or missing proof* keeps its rule for every other case.
 - §9, *Manager View*: it also carries the list of deferred findings (CR-057, D-057-3).
 - §8, *Phases and decisions* (Design and planning) and §8.1, *Design and planning*: the dependency map is among
   the products of Design and planning (CR-058, D-058-1).

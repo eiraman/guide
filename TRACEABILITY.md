@@ -427,10 +427,16 @@ Paragraphs added or changed by change requests CR-057 and CR-058 in 1.0.0-rc.9 (
 | CR057-01 | §4 Accountabilities | Triage of findings (CR-057, N; new paragraph: one report, four choices, record, no automatic correction round, limits of the first law) |
 | CR057-02 | §6 Competition and independent verification | Classes of severity (CR-057, N; new paragraph) |
 | CR057-03 | §9 Commitments and artifacts | Deferred findings (CR-057, N; new paragraph; the list is visible in the Manager View) |
-| CR057-04 | §9 Commitments and artifacts | Definition of done (CR-057, N; a finding deferred or ignored does not keep the package open) |
+| CR057-04 | §9 Commitments and artifacts | Definition of done (CR-057, N; explicit exception: the AI Manager MAY have a package closed with a deferred or ignored finding, a mandatory check not passed included, by recording the choice; limits of the first law and §14 stay) |
+| CR057-05 | §4 Accountabilities | AI Manager, list of what it does (CR-057, D; new item on sorting the findings) |
+| CR057-06 | §9 Commitments and artifacts | Manager View (CR-057, D; carries the list of deferred findings) |
+| CR057-07 | §9 Commitments and artifacts | Dissent or missing proof (CR-057, D; a choice recorded under the exception is not dissent) |
+| CR057-08 | §6 Competition and independent verification | Review by samples (CR-057, D; a deferred defect becomes a permanent check when corrected, an ignored one does not) |
 | CR058-01 | §9 Commitments and artifacts | Dependency map (CR-058, N; new paragraph: map, update with the code, list of impacts, completeness and consistency check) |
 | CR058-02 | §4 Accountabilities | AI Coordinator (CR-058, N; two new duties: list of impacts before opening, check before closing) |
 | CR058-03 | §8 Lifecycle and events / §8.1 Phase playbooks | Phases and decisions, item Design and planning; Design and planning (CR-058, D; the dependency map is among the products of Design and planning) |
+| CR058-04 | §12 Writing for the Human Manager | Three layers of documentation, item Operational (CR-058, D; dependency map added) |
+| CR058-05 | §14.1 Requirements per adoption level | Operational documents (CR-058, N; dependency map added to what the operational layer MUST include) |
 
 ## Count check
 
@@ -450,6 +456,6 @@ Paragraphs added or changed by change requests CR-057 and CR-058 in 1.0.0-rc.9 (
 
 - Rows added by CR-047: **12** (12 normative, 0 descriptive); every one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.8 by reading each paragraph; the full coverage check below was not re-run.
 
-- Rows added by CR-057 and CR-058: **7** (6 normative, 1 descriptive); every normative one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
+- Rows added by CR-057 and CR-058: **13** (7 normative, 6 descriptive); every normative one has a key word in capitals in its paragraph, and the descriptive ones add no key word to their paragraph. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
 
 Result: **PASS**. G rows in the coverage table equal rows mapped (189 = 189), and every RFC row maps to a paragraph of the Guide. The check is run by a script that reads the coverage table, this table and the Guide, finds each paragraph by its label, and tests the key words.
