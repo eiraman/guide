@@ -26,11 +26,11 @@ the `guide` repository.
 ## [1.0.0-rc.9+it.1] - 2026-12-10
 
 Translation of The Eiraman Guide 1.0.0-rc.9 (local candidate, not tagged), which implements change requests
-CR-057 and CR-058 ([RFC 0009](../../rfcs/0009-triage-of-findings-dependency-map.md)). It starts from
+CR-057 and CR-058, with two refinements of CR-059 ([RFC 0009](../../rfcs/0009-triage-of-findings-dependency-map.md)). It starts from
 `1.0.0-rc.8+it.1`, whose text is kept wherever the source is unchanged. Local candidate: not tagged, not pushed.
-Key words as in the source: the totals are 449 DEVE/DEVONO, 80 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON
-DOVREBBE/NON DOVREBBERO and 38 PUÒ/POSSONO, the same as the English text section by section (§4, §6 and §9 change:
-+8 DEVE and +2 NON DEVE, +2 DEVE, +11 DEVE, +1 NON DEVE and +1 PUÒ).
+Key words as in the source: the totals are 450 DEVE/DEVONO, 80 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON
+DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO, the same as the English text section by section (§4, §6 and §9 change:
++8 DEVE and +2 NON DEVE, +2 DEVE, +12 DEVE, +1 NON DEVE and +2 PUÒ).
 
 ### Changed
 
@@ -40,8 +40,12 @@ DOVREBBE/NON DOVREBBERO and 38 PUÒ/POSSONO, the same as the English text sectio
 - **§8, §8.1**: «la mappa delle dipendenze (§9)» among the products of Design e planning.
 - **§9**: the new paragraphs «Mappa delle dipendenze» and «Rilievi rimandati»; «Definizione di completato» (the
   explicit exception of the Manager AI, by decision of the Human Manager), «Dissenso o prova mancante» and «Vista del
-  Manager» extended; §6 «Revisione a campione»: deferred and ignored defects and the permanent check.
-- **§12, §14.1**: the mappa delle dipendenze joins the operational layer and the operational documents.
+  Manager» extended; §6 «Revisione a campione»: deferred and ignored defects and the permanent check; «Scheda del Work
+  Package» (CR-059, L9): the maximum number of correction rounds is the last safeguard, and the Manager AI PUÒ raise it
+  only under three conditions and DEVE record it (+1 DEVE, +1 PUÒ).
+- **§12, §14.1**: the mappa delle dipendenze joins the operational layer and the operational documents; §12 «Messaggi tra
+  agenti» (CR-059, L7): a message that fails the format check is not delivered as a message, its content is kept and
+  only the form is redone (no key word added).
 - Title block and «Nota alla traduzione»: version 1.0.0-rc.9, December 2026; the note says that the Guide is a local
   candidate, as the rc.8 candidate did before its release.
 - `GLOSSARY.it.md`: severity classes (blocking, mandatory, optional: bloccante, mandatorio, facoltativo), triage of

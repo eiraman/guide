@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Notes on the source
 
-Points of the English source, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md) 1.0.0-rc.9 (commit `f7da2e1`), found
+Points of the English source, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md) 1.0.0-rc.9 (commit `1426d57`), found
 ambiguous or odd while preparing the Italian translation, [EIRAMAN-GUIDE.it.md](EIRAMAN-GUIDE.it.md). Each
 point is translated faithfully and is not corrected: the English text is canonical, and a correction of the
 source needs an RFC. These notes are part of the translation and share its version and its
