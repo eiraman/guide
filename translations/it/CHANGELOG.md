@@ -25,9 +25,9 @@ the `guide` repository.
 
 ## [1.0.0-rc.9+it.1] - 2026-12-18
 
-Translation of The Eiraman Guide 1.0.0-rc.9 (local candidate, not tagged), which implements change requests
+Translation of The Eiraman Guide 1.0.0-rc.9 (commit `0825a1f`), which implements change requests
 CR-057 and CR-058, with two refinements of CR-059 ([RFC 0009](../../rfcs/0009-triage-of-findings-dependency-map.md)). It starts from
-`1.0.0-rc.8+it.1`, whose text is kept wherever the source is unchanged. Local candidate: not tagged, not pushed.
+`1.0.0-rc.8+it.1`, whose text is kept wherever the source is unchanged.
 Key words as in the source: the totals are 450 DEVE/DEVONO, 80 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON
 DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO, the same as the English text section by section (§4, §6 and §9 change:
 +8 DEVE and +2 NON DEVE, +2 DEVE, +12 DEVE, +1 NON DEVE and +2 PUÒ).
@@ -46,8 +46,8 @@ DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO, the same as the English text sectio
 - **§12, §14.1**: the mappa delle dipendenze joins the operational layer and the operational documents; §12 «Messaggi tra
   agenti» (CR-059, L7): a message that fails the format check is not delivered as a message, its content is kept and
   only the form is redone (no key word added).
-- Title block and «Nota alla traduzione»: version 1.0.0-rc.9, December 2026; the note says that the Guide is a local
-  candidate, as the rc.8 candidate did before its release.
+- Title block and «Nota alla traduzione»: version 1.0.0-rc.9, December 2026; the note cites the commit of the source
+  (`0825a1f`), as the one of rc.8 did.
 - `GLOSSARY.it.md`: severity classes (blocking, mandatory, optional: bloccante, mandatorio, facoltativo), triage of
   findings, deferred findings, dependency map, list of impacts, completeness and consistency check.
 - `SOURCE-NOTES.md`: the source is 1.0.0-rc.9; the quotations of the 37 points in force were checked again in both

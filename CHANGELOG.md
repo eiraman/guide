@@ -48,7 +48,7 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 
 ## [1.0.0-rc.9] - 2026-12-18
 
-Ninth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
+Ninth release candidate. Not yet in force and **not measured**. It
 implements change requests CR-057 (triage of review findings by the AI Manager) and CR-058 (dependency map and
 completeness and consistency check), described in [RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md), and
 two refinements of CR-059 (a message that fails the format check keeps its content; check before the cap on correction rounds), described in the same RFC.
