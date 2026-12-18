@@ -12,8 +12,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 - **Conflicts of interest:** none
 - **Owner of the decision:** Author (Guide)
 - **Affected artifacts:** Guide §4, §6, §8, §8.1, §9, §12, §14.1; `TRACEABILITY.md`; the Italian translation. In separate releases: the Role Profiles of the AI Manager, the AI Coordinator and the reviewers, and the Tools that build the report and the work orders
-- **State:** draft
-- **Dates:** opened 2026-12-10 · comment period ends 2026-12-24
+- **State:** accepted
+- **Dates:** opened 2026-12-10 · comment period ends 2026-12-24 · accepted 2026-12-18, before the end of the comment period (deviation, see Decision)
 - **Change requests:** CR-057 (decisions D-057-1, D-057-2, D-057-3, D-057-5) and CR-058 (decisions D-058-1 to D-058-4) of the project "Eiraman Open Framework"; and, as two refinements of the same candidate, lessons L7 and L9 of CR-059
 - **Replaces in part:** nothing; it adds to RFC 0008 (the AI Manager, its four laws and its derogations)
 
@@ -116,6 +116,10 @@ Obligations are added (MINOR in the sense of VERSIONING), and one is weakened by
 
 ## Decision
 
-*Filled in by the owner.* Accepted | Rejected | Postponed, on <date>, by <role>.
+**Accepted**, on 2026-12-18, by the Author: the decisions of CR-057 (D-057-1, D-057-2, D-057-3, D-057-5) and of CR-058 (D-058-1 to D-058-4), and the two refinements of CR-059 (lessons L7 and L9), as written in this RFC.
 
-Written reasons:
+Written reasons: the first version of a product should reach the Human Manager early and be improved afterwards, so a finding of less weight must not hold a version back, and each choice on a finding is recorded with the law applied and the reason. A change must reach everything that depends on it before a package is closed, and a map kept with the code makes that check possible. The two refinements keep work from being lost for a matter of form, and put control before a cap is lifted.
+
+**Deviation from the comment period.** The decision was taken before the end of the comment period (2026-12-24), as for RFC 0006, RFC 0007 and RFC 0008. The deviation is recorded here and in the changelog; it does not change the process for later RFCs, and the founding contributors may reopen any point with a new RFC.
+
+**Implementation.** Applied in candidate 1.0.0-rc.9 of the Guide, which is not measured.

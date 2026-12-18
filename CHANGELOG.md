@@ -84,7 +84,9 @@ MAY 37 → 39 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +12 MUST, +1 MUST N
   the decision.
 - §4, *AI Coordinator*: the new duty on the list of impacts and the check, and the report of the candidate; §4, *AI
   Manager*: the new item on sorting the findings.
-- `rfcs/0009-triage-of-findings-dependency-map.md`, state draft, and its row in `rfcs/README.md`.
+- `rfcs/0009-triage-of-findings-dependency-map.md`, state accepted, and its row in `rfcs/README.md`. The Author accepted it on
+  18 December 2026, before the end of its comment period (24 December 2026): a recorded deviation, as for RFC 0006,
+  RFC 0007 and RFC 0008.
 - `TRACEABILITY.md`: rows CR057-01 to CR057-08 and CR058-01 to CR058-05.
 - `translations/it/`: the Italian text carries the same rules, version `1.0.0-rc.9+it.1`.
 

@@ -36,4 +36,4 @@ A rejected Guide RFC may be resubmitted with new evidence after 6 months.
 | [0006](0006-security-measurement-self-feeding.md) | The managerial role in security, measuring the method against a baseline, and a method that feeds itself | Author (Guide) | accepted |
 | [0007](0007-digital-seniority-pyramid.md) | Digital Seniority as a pyramid, review by samples and the agent dialect (the Interpreter replaced by RFC 0008) | Author (Guide) | accepted |
 | [0008](0008-ai-manager-proportionate-discovery.md) | The AI Manager, bound only by its laws, and a proportionate Discovery and Design | Author (Guide) | accepted |
-| [0009](0009-triage-of-findings-dependency-map.md) | Triage of review findings by the AI Manager, and the dependency map with the completeness and consistency check | Author (Guide) | draft |
+| [0009](0009-triage-of-findings-dependency-map.md) | Triage of review findings by the AI Manager, and the dependency map with the completeness and consistency check | Author (Guide) | accepted |
