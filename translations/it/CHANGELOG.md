@@ -51,7 +51,7 @@ DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO, the same as the English text sectio
 - `GLOSSARY.it.md`: severity classes (blocking, mandatory, optional: bloccante, mandatorio, facoltativo), triage of
   findings, deferred findings, dependency map, list of impacts, completeness and consistency check.
 - `SOURCE-NOTES.md`: the source is 1.0.0-rc.9; the quotations of the 37 points in force were checked again in both
-  texts and are unchanged.
+  texts and are unchanged. `SOURCE-NOTES.md` names the commit of the last change of the English text.
 
 ## [1.0.0-rc.8+it.1] - 2026-12-05
 
