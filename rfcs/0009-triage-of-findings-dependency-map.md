@@ -14,12 +14,12 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 - **Affected artifacts:** Guide §4, §6, §8, §8.1, §9, §12, §14.1; `TRACEABILITY.md`; the Italian translation. In separate releases: the Role Profiles of the AI Manager, the AI Coordinator and the reviewers, and the Tools that build the report and the work orders
 - **State:** draft
 - **Dates:** opened 2026-12-10 · comment period ends 2026-12-24
-- **Change requests:** CR-057 (decisions D-057-1, D-057-2, D-057-3, D-057-5) and CR-058 (decisions D-058-1 to D-058-4) of the project "Eiraman Open Framework"
+- **Change requests:** CR-057 (decisions D-057-1, D-057-2, D-057-3, D-057-5) and CR-058 (decisions D-058-1 to D-058-4) of the project "Eiraman Open Framework"; and, as two refinements of the same candidate, lessons L7 and L9 of CR-059
 - **Replaces in part:** nothing; it adds to RFC 0008 (the AI Manager, its four laws and its derogations)
 
 ## Summary
 
-Two changes to how a candidate is reviewed and closed. First (CR-057), every review finding reaches the AI Manager in one report, classified in three classes of severity, and the AI Manager sorts each finding, under its laws, into one of four choices: bring it to the Human Manager, have it executed now, defer it to the next version, or ignore it. Deferred findings go into a list visible to the Human Manager. The closing rules of §9 and §6 gain an explicit exception: the AI Manager may have a package closed with a deferred or ignored finding, a mandatory check not passed included, by recording the choice. A new round of correction starts only for the findings chosen to be executed. Second (CR-058), the project keeps a dependency map, produced in Design and updated with the code; from it the AI Coordinator derives, before a Work Package that changes something, the list of impacts, and before closing it runs a completeness and consistency check that the independent reviewer controls.
+Two changes to how a candidate is reviewed and closed. First (CR-057), every review finding reaches the AI Manager in one report, classified in three classes of severity, and the AI Manager sorts each finding, under its laws, into one of four choices: bring it to the Human Manager, have it executed now, defer it to the next version, or ignore it. Deferred findings go into a list visible to the Human Manager. The closing rules of §9 and §6 gain an explicit exception: the AI Manager may have a package closed with a deferred or ignored finding, a mandatory check not passed included, by recording the choice. A new round of correction starts only for the findings chosen to be executed. Second (CR-058), the project keeps a dependency map, produced in Design and updated with the code; from it the AI Coordinator derives, before a Work Package that changes something, the list of impacts, and before closing it runs a completeness and consistency check that the independent reviewer controls. Two refinements from CR-059 follow in the same candidate: a message that fails the format check keeps its content and only the form is redone (§12), and the maximum number of correction rounds is the last safeguard, raised only after a check (§9).
 
 ## Motivation
 
@@ -59,6 +59,10 @@ The proposed text is in `EIRAMAN-GUIDE.md` 1.0.0-rc.9. The paragraphs below give
 >
 > **Deferred findings.** The findings that the AI Manager defers (§4, Triage of findings) MUST enter a list for the next version, each with its class of severity, the law applied and the reason. The list MUST be visible to the Human Manager in the Manager View.
 
+**§9, Work Package record (CR-059, lesson L9).** Old ends: "…when the rounds are exhausted, the AI Coordinator MUST send an open choice to the AI Manager." New adds: "The maximum number of correction rounds is the last safeguard; the check comes first, and the AI Manager MAY raise it only if whoever decides sees what happened in the previous rounds, the register reports what really happened, and it is established when to stop and escalate, and MUST record it."
+
+**§12, Messages between agents (CR-059, lesson L7).** Old: "…a message that fails it is not delivered." New: "…a message that fails it is not delivered as a message: its content is kept and only the form is redone."
+
 **§9, Manager View.** Old: "…the AI Manager's own decisions with their reasons, and the Human Manager's decisions in their words." New: "…the AI Manager's own decisions with their reasons, the list of deferred findings, and the Human Manager's decisions in their words."
 
 **§12, Three layers of documentation, Operational; §14.1, Operational documents.** The dependency map is added to the operational list and to the operational documents required at every level.
@@ -77,8 +81,8 @@ Obligations are added (MINOR in the sense of VERSIONING), and one is weakened by
   |---|---|---|
   | §4 | 2 / 31 / 0 / 1 / 1 | 4 / 39 / 0 / 1 / 1 |
   | §6 | 2 / 30 / 0 / 3 / 1 | 2 / 32 / 0 / 3 / 1 |
-  | §9 | 8 / 37 / 0 / 0 / 5 | 9 / 48 / 0 / 0 / 6 |
-  | Total | 77 / 428 / 3 / 7 / 37 | 80 / 449 / 3 / 7 / 38 |
+  | §9 | 8 / 37 / 0 / 0 / 5 | 9 / 49 / 0 / 0 / 7 |
+  | Total | 77 / 428 / 3 / 7 / 37 | 80 / 450 / 3 / 7 / 39 |
 
   The other sections are unchanged in count. No key word is removed; the exception in Definition of done weakens the rule on closing and is recorded in the changelog under Changed.
 - **Adopters.** The AI Manager sorts the findings of every candidate and keeps the list of deferred findings in the Manager View; the AI Coordinator derives the list of impacts and runs the completeness and consistency check; the project keeps a dependency map. The cost is the upkeep of the map; the saving is the rounds of correction that the triage does not start.
@@ -98,7 +102,7 @@ Obligations are added (MINOR in the sense of VERSIONING), and one is weakened by
 ## Acceptance evidence
 
 - `TRACEABILITY.md`: all earlier rows kept; rows CR057-01 to CR057-08 and CR058-01 to CR058-05.
-- Key words of the English and the Italian text equal section by section (80 MUST NOT, 449 MUST, 3 SHOULD NOT, 7 SHOULD, 38 MAY).
+- Key words of the English and the Italian text equal section by section (80 MUST NOT, 450 MUST, 3 SHOULD NOT, 7 SHOULD, 39 MAY).
 - No provider, model or tool named in the new text of the Guide; no local path.
 - Independent review of the diff against 1.0.0-rc.8: every changed line maps to this RFC or to the changelog.
 - **Not measured.** The rules have not been tried in a real pilot; their effect on cost and on rounds of correction is to be measured, as §15 asks.

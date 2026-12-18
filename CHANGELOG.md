@@ -50,10 +50,11 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 
 Ninth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
 implements change requests CR-057 (triage of review findings by the AI Manager) and CR-058 (dependency map and
-completeness and consistency check), described in [RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md).
+completeness and consistency check), described in [RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md), and
+two refinements of CR-059 (a message that fails the format check keeps its content; check before the cap on correction rounds), described in the same RFC.
 Obligations are added, and the closing rules of §9 and §6 gain an explicit exception (see Changed), by decision of the Human Manager («Sì, con registrazione»); the change is MINOR in the sense of VERSIONING. RFC 2119
-key words in the whole Guide, from 1.0.0-rc.8: MUST 428 → 449, MUST NOT 77 → 80, SHOULD 7 → 7, SHOULD NOT 3 → 3,
-MAY 37 → 38 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST, +1 MUST NOT and +1 MAY).
+key words in the whole Guide, from 1.0.0-rc.8: MUST 428 → 450, MUST NOT 77 → 80, SHOULD 7 → 7, SHOULD NOT 3 → 3,
+MAY 37 → 39 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +12 MUST, +1 MUST NOT and +2 MAY).
 
 ### Added
 
@@ -77,6 +78,10 @@ MAY 37 → 38 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST, +1 MUST N
   something the AI Coordinator MUST derive from it the list of impacts and put it in the work order of the builder,
   and before closing it MUST run the completeness and consistency check (every item treated, none left in the old
   form); the outcome goes into the report for the AI Manager and, when the package is reviewed, the reviewer MUST check it.
+- §9, *Work Package record* (CR-059, lesson L9): the maximum number of correction rounds is the last safeguard and the
+  check comes first; the AI Manager MAY raise the maximum only if whoever decides sees what happened in the previous
+  rounds, the register reports what really happened, and it is established when to stop and escalate, and MUST record
+  the decision.
 - §4, *AI Coordinator*: the new duty on the list of impacts and the check, and the report of the candidate; §4, *AI
   Manager*: the new item on sorting the findings.
 - `rfcs/0009-triage-of-findings-dependency-map.md`, state draft, and its row in `rfcs/README.md`.
@@ -100,6 +105,9 @@ MAY 37 → 38 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +11 MUST, +1 MUST N
   the products of Design and planning (CR-058, D-058-1).
 - §12, *Three layers of documentation* (operational layer) and §14.1, *Operational documents*: the dependency map
   joins the operational documents (CR-058).
+- §12, *Messages between agents* (CR-059, lesson L7): a message that fails the format check is not delivered as a
+  message, but its content is kept and only the form is redone; before, it was not delivered. No key word is added or
+  removed.
 - Link block at the foot: `[1.0.0-rc.9]` is added and `[Unreleased]` compares from v1.0.0-rc.9.
 
 ### Removed

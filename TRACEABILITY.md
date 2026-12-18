@@ -438,6 +438,15 @@ Paragraphs added or changed by change requests CR-057 and CR-058 in 1.0.0-rc.9 (
 | CR058-04 | §12 Writing for the Human Manager | Three layers of documentation, item Operational (CR-058, D; dependency map added) |
 | CR058-05 | §14.1 Requirements per adoption level | Operational documents (CR-058, N; dependency map added to what the operational layer MUST include) |
 
+## Rows added by CR-059
+
+Paragraphs changed by change request CR-059 in 1.0.0-rc.9 ([RFC 0009](rfcs/0009-triage-of-findings-dependency-map.md)). The earlier rows stay as they are. Each row is normative (N) unless marked descriptive (D).
+
+| Row | Guide section | Paragraph |
+|---|---|---|
+| CR059-01 | §12 Writing for the Human Manager | Messages between agents (CR-059 L7, D; a message that fails the format check is not delivered as a message: its content is kept and only the form is redone) |
+| CR059-02 | §9 Commitments and artifacts | Work Package record (CR-059 L9, N; the maximum number of correction rounds is the last safeguard; the AI Manager MAY raise it only under three conditions and MUST record it) |
+
 ## Count check
 
 - G rows in the coverage table: **189** (160 in the first draft; 29 rows moved from the Extended Framework by PA-1 C and PA-6 B)
@@ -457,5 +466,7 @@ Paragraphs added or changed by change requests CR-057 and CR-058 in 1.0.0-rc.9 (
 - Rows added by CR-047: **12** (12 normative, 0 descriptive); every one has a key word in capitals in its paragraph. Checked for 1.0.0-rc.8 by reading each paragraph; the full coverage check below was not re-run.
 
 - Rows added by CR-057 and CR-058: **13** (7 normative, 6 descriptive); every normative one has a key word in capitals in its paragraph, and the descriptive ones add no key word to their paragraph. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
+
+- Rows added by CR-059: **2** (1 normative, 1 descriptive); the normative one has key words in capitals in its paragraph, and the descriptive one adds none. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
 
 Result: **PASS**. G rows in the coverage table equal rows mapped (189 = 189), and every RFC row maps to a paragraph of the Guide. The check is run by a script that reads the coverage table, this table and the Guide, finds each paragraph by its label, and tests the key words.
