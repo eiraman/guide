@@ -23,7 +23,7 @@ the `guide` repository.
 
 ## [Unreleased]
 
-## [1.0.0-rc.9+it.1] - 2026-12-10
+## [1.0.0-rc.9+it.1] - 2026-12-18
 
 Translation of The Eiraman Guide 1.0.0-rc.9 (local candidate, not tagged), which implements change requests
 CR-057 and CR-058, with two refinements of CR-059 ([RFC 0009](../../rfcs/0009-triage-of-findings-dependency-map.md)). It starts from
@@ -42,7 +42,7 @@ DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO, the same as the English text sectio
   explicit exception of the Manager AI, by decision of the Human Manager), «Dissenso o prova mancante» and «Vista del
   Manager» extended; §6 «Revisione a campione»: deferred and ignored defects and the permanent check; «Scheda del Work
   Package» (CR-059, L9): the maximum number of correction rounds is the last safeguard, and the Manager AI PUÒ raise it
-  only under three conditions and DEVE record it (+1 DEVE, +1 PUÒ).
+  only under three conditions (the last: «la fermata funziona ed è stata provata») and DEVE record it (+1 DEVE, +1 PUÒ).
 - **§12, §14.1**: the mappa delle dipendenze joins the operational layer and the operational documents; §12 «Messaggi tra
   agenti» (CR-059, L7): a message that fails the format check is not delivered as a message, its content is kept and
   only the form is redone (no key word added).
