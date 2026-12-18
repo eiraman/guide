@@ -59,7 +59,7 @@ The proposed text is in `EIRAMAN-GUIDE.md` 1.0.0-rc.9. The paragraphs below give
 >
 > **Deferred findings.** The findings that the AI Manager defers (§4, Triage of findings) MUST enter a list for the next version, each with its class of severity, the law applied and the reason. The list MUST be visible to the Human Manager in the Manager View.
 
-**§9, Work Package record (CR-059, lesson L9).** Old ends: "…when the rounds are exhausted, the AI Coordinator MUST send an open choice to the AI Manager." New adds: "The maximum number of correction rounds is the last safeguard; the check comes first, and the AI Manager MAY raise it only if whoever decides sees what happened in the previous rounds, the register reports what really happened, and it is established when to stop and escalate, and MUST record it."
+**§9, Work Package record (CR-059, lesson L9).** Old ends: "…when the rounds are exhausted, the AI Coordinator MUST send an open choice to the AI Manager." New adds: "The maximum number of correction rounds is the last safeguard; the check comes first, and the AI Manager MAY raise it only if whoever decides sees what happened in the previous rounds, the register reports what really happened, and the stop works and has been tried, and MUST record it."
 
 **§12, Messages between agents (CR-059, lesson L7).** Old: "…a message that fails it is not delivered." New: "…a message that fails it is not delivered as a message: its content is kept and only the form is redone."
 

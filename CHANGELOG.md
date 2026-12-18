@@ -46,7 +46,7 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
   2026-11-27, with no change to the text; the "Not verified" point is closed under D-IT-1 (CR-032). The Guide version and the
   translation version are unchanged, and nothing is tagged (VERSIONING §1, notes).
 
-## [1.0.0-rc.9] - 2026-12-10
+## [1.0.0-rc.9] - 2026-12-18
 
 Ninth release candidate, local candidate: not tagged, not pushed. Not yet in force and **not measured**. It
 implements change requests CR-057 (triage of review findings by the AI Manager) and CR-058 (dependency map and
@@ -80,7 +80,7 @@ MAY 37 → 39 (§4 +8 MUST and +2 MUST NOT, §6 +2 MUST, §9 +12 MUST, +1 MUST N
   form); the outcome goes into the report for the AI Manager and, when the package is reviewed, the reviewer MUST check it.
 - §9, *Work Package record* (CR-059, lesson L9): the maximum number of correction rounds is the last safeguard and the
   check comes first; the AI Manager MAY raise the maximum only if whoever decides sees what happened in the previous
-  rounds, the register reports what really happened, and it is established when to stop and escalate, and MUST record
+  rounds, the register reports what really happened, and the stop works and has been tried, and MUST record
   the decision.
 - §4, *AI Coordinator*: the new duty on the list of impacts and the check, and the report of the candidate; §4, *AI
   Manager*: the new item on sorting the findings.
