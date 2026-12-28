@@ -7,7 +7,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 **Versione 1.0.0-rc.10 · dicembre 2026 · Release candidate**
 
-> **Nota alla traduzione.** Questo documento è la traduzione italiana curata di *The Eiraman Guide*, versione 1.0.0-rc.10 (repository `guide`, commit `ea8c9fe`). Versione della traduzione: **1.0.0-rc.10+it.1**. Il testo inglese, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md), è il testo canonico. La traduzione è curata e approvata dall'Autore (decisione D-IT-1). Il testo normativo è quello inglese, che prevale in caso di differenza. La traduzione non aggiunge, non toglie e non modifica alcuna regola. Sezioni e paragrafi hanno la stessa numerazione e lo stesso ordine dell'originale.
+> **Nota alla traduzione.** Questo documento è la traduzione italiana curata di *The Eiraman Guide*, versione 1.0.0-rc.10 (repository `guide`, commit `9899ce4`). Versione della traduzione: **1.0.0-rc.10+it.1**. Il testo inglese, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md), è il testo canonico. La traduzione è curata e approvata dall'Autore (decisione D-IT-1). Il testo normativo è quello inglese, che prevale in caso di differenza. La traduzione non aggiunge, non toglie e non modifica alcuna regola. Sezioni e paragrafi hanno la stessa numerazione e lo stesso ordine dell'originale.
 >
 > Le parole chiave normative sono tradotte così, sempre in maiuscolo: MUST = DEVE (al plurale DEVONO); MUST NOT = NON DEVE (NON DEVONO); SHOULD = DOVREBBE (DOVREBBERO); SHOULD NOT = NON DOVREBBE (NON DOVREBBERO); MAY = PUÒ (POSSONO). Rendono le parole chiave inglesi con lo stesso significato (RFC 2119 e RFC 8174). I termini del metodo e le scelte di traduzione sono nel [glossario](GLOSSARY.it.md); i punti ambigui della fonte, tradotti fedelmente, sono in [SOURCE-NOTES.md](SOURCE-NOTES.md); le modifiche alla traduzione sono nel suo [CHANGELOG](CHANGELOG.md).
 
@@ -93,7 +93,7 @@ Quattro principi delimitano ogni regola del metodo.
 **Manager umano.** La persona di business che governa il progetto e ha la responsabilità della direzione del prodotto. Il Manager umano:
 - DEVE descrivere gli utenti e il processo;
 - DEVE approvare la Visione, i Principi, i criteri di successo, il mandato, la spesa, le salite di livello di adozione e, nella modalità bloccante (§14), la classe del progetto, direttamente oppure, dove Approvazioni in vece del Manager umano lo consente, attraverso il Manager AI;
-- DEVE decidere i Do e approvare il ciclo di governo successivo, alla stessa condizione, e DEVE accettare o rifiutare il risultato direttamente (Approvazioni in vece del Manager umano);
+- DEVE decidere i Do e approvare il ciclo di governo successivo, alla stessa condizione, e DEVE accettare o rifiutare il risultato di persona: il Manager AI non lo decide mai in sua vece, anche quando la richiesta arriva al Manager umano attraverso di lui (Approvazioni in vece del Manager umano);
 - PUÒ autorizzare il collegamento di un account o di una cartella attraverso il consenso nativo della piattaforma;
 - DEVE ricevere le decisioni tecniche tradotte in funzioni, costi, tempi e impatto su utenti e dati, mai in forma tecnica.
 
