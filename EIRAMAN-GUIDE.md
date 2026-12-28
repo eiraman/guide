@@ -89,7 +89,7 @@ Four principles bound every rule of the method.
 **Human Manager.** The business person who governs the project and owns the product's direction. The Human Manager:
 - MUST describe the users and the process;
 - MUST approve the Vision, Principles, success criteria, mandate, spending, adoption-level upgrades and, in the blocking mode (§14), the project class, directly or, where Approvals in the Human Manager's stead allows, through the AI Manager;
-- MUST decide Do escalations and approve the next governance cycle, under the same condition, and MUST accept or reject the result directly (Approvals in the Human Manager's stead);
+- MUST decide Do escalations and approve the next governance cycle, under the same condition, and MUST accept or reject the result themselves: the AI Manager never decides it in their stead, even when the request reaches them through it (Approvals in the Human Manager's stead);
 - MAY authorise linking an account or folder through the platform's native consent;
 - MUST receive technical decisions translated into functions, costs, time and impact on users and data, never in technical form.
 

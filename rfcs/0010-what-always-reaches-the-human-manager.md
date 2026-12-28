@@ -43,7 +43,7 @@ The proposed text is in `EIRAMAN-GUIDE.md` 1.0.0-rc.10.
 
 **§4, AI Manager.** The sentence "what follows describes how the laws lead it to act, not limits beside them" adds: "except the list of what it does not decide (Approvals in the Human Manager's stead)".
 
-**§4, Human Manager, second item.** Old: "…and MUST accept or reject the result;". New: "…and MUST accept or reject the result directly (Approvals in the Human Manager's stead);".
+**§4, Human Manager, second item.** Old: "…and MUST accept or reject the result;". New: "…and MUST accept or reject the result themselves: the AI Manager never decides it in their stead, even when the request reaches them through it (Approvals in the Human Manager's stead);".
 
 **§5, Do through the AI Manager.** The reference to §4 adds: "which lists what it does not decide, the mandate's reserved matters among it".
 
@@ -80,6 +80,8 @@ The rule restricts what the AI Manager may decide (MINOR in the sense of VERSION
 
 1. **Later changes of the mandate.** The list names the approval of the first mandate. A later change of what was asked, of the spending cap or of the security chosen reaches the Human Manager; whether other later changes, such as a change of the delegation or of the reserved matters, also always reach them is not stated.
 2. **Running above the qualified level.** §14.2 asks an explicit decision of the Human Manager, which the AI Manager can take in their stead under §4, unless the mandate reserves the matter or the decision changes the security chosen.
+3. **Principles at the end of Design.** When the mandate reserves «impact on Vision, Principles or success criteria», whether the approval of the proposed Principles at the end of Design and planning (§8) always reaches the Human Manager is not stated.
+4. **New version of a project.** Whether the mandate of a new version of a project counts as a first mandate is not stated.
 
 ## Decision
 

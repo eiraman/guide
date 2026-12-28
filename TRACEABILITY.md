@@ -454,7 +454,7 @@ Paragraphs changed by change request CR-061 in 1.0.0-rc.10 ([RFC 0010](rfcs/0010
 | Row | Guide section | Paragraph |
 |---|---|---|
 | CR061-01 | §4 Accountabilities | Approvals in the Human Manager's stead (CR-061, N; complete list of what always reaches the Human Manager and that the AI Manager MUST NOT decide in their stead) |
-| CR061-02 | §4 Accountabilities | Human Manager, item on Do escalations and the result (CR-061, N; the result is accepted or rejected directly) |
+| CR061-02 | §4 Accountabilities | Human Manager, item on Do escalations and the result (CR-061, N; the Human Manager accepts or rejects the result themselves) |
 | CR061-03 | §5 3D escalation: Deny, Delegate, Do | Do through the AI Manager (CR-061, D; refers to the list) |
 | CR061-04 | §8 Lifecycle and events | Phases and decisions (CR-061, D; refers to the list) |
 | CR061-05 | §4 Accountabilities | AI Manager (CR-061, D; the list of what it does not decide is the exception to the four laws being its only rules) |

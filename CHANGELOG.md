@@ -71,11 +71,13 @@ in the whole Guide, from 1.0.0-rc.9: MUST 450 → 451, MUST NOT 80 → 81, SHOUL
 ### Changed
 
 - §4, *Approvals in the Human Manager's stead* (decisions D-061-2 and D-061-3): the paragraph now holds the complete
-  list of what always reaches the Human Manager. The items already in force (a higher spending cap, a change of what
-  was asked or of the security chosen, the Vision when the judge of Discovery is not «convergent», critical
-  information that cannot be assumed) are moved into the list with no change of meaning. Every other decision, one-way
+  list of what always reaches the Human Manager. The list has six items, all under the MUST and MUST NOT of the
+  paragraph. Three of them were already in force as text without a key word (a higher spending cap and any change of
+  what was asked or of the security chosen; the Vision when the judge of Discovery is not «convergent»; critical
+  information that cannot be assumed): they are now normative. Every other decision, one-way
   doors included, is still decided by the AI Manager within the delegation of the mandate and recorded.
-- §4, *Human Manager*: the result is accepted or rejected directly.
+- §4, *Human Manager*: the Human Manager accepts or rejects the result themselves; the AI Manager never decides it
+  in their stead, even when the request reaches them through it.
 - §4, *AI Manager*: the sentence that its only rules are the four laws now names the one exception, the list of what
   it does not decide; before, it would have contradicted the new rule.
 - §5, *Do through the AI Manager*, and §8, *Phases and decisions*: they refer to the list; before, they could be read
