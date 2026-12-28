@@ -26,7 +26,7 @@ the `guide` repository.
 ## [1.0.0-rc.10+it.1] - 2026-12-28
 
 Translation of The Eiraman Guide 1.0.0-rc.10 (commit `9899ce4`), which implements CR-061 of the method project
-([RFC 0010](../../rfcs/0010-what-always-reaches-the-human-manager.md), draft). It starts from
+([RFC 0010](../../rfcs/0010-what-always-reaches-the-human-manager.md), accepted). It starts from
 `1.0.0-rc.9+it.1`, whose text is kept wherever the source is unchanged. Key words as in the source: the totals are
 451 DEVE/DEVONO, 81 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO,
 the same as the English text section by section (§4: +1 DEVE and +1 NON DEVE).

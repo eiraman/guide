@@ -49,7 +49,7 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
 ## [1.0.0-rc.10] - 2026-12-28
 
 Tenth release candidate. Not yet in force and **not measured**. It implements CR-061 of the method project,
-described in [RFC 0010](rfcs/0010-what-always-reaches-the-human-manager.md) (draft). It is a more restrictive
+described in [RFC 0010](rfcs/0010-what-always-reaches-the-human-manager.md) (accepted). It is a more restrictive
 rule for the AI Manager, wanted by the Human Manager: the approval of the first mandate, the matters that the
 mandate reserves to the Human Manager, and the acceptance or rejection of the result always reach the Human
 Manager, and the AI Manager does not decide them in their stead. The other rules on what reaches the Human
@@ -64,7 +64,11 @@ in the whole Guide, from 1.0.0-rc.9: MUST 450 → 451, MUST NOT 80 → 81, SHOUL
   the matters that the mandate reserves to the Human Manager; the acceptance or rejection of the result. The
   declared exception of the informative mode stays: personal data and third parties do not reach the Human Manager
   as a Do on that ground alone (§5).
-- `rfcs/0010-what-always-reaches-the-human-manager.md`, state draft, and its row in `rfcs/README.md`.
+- `rfcs/0010-what-always-reaches-the-human-manager.md`, state accepted, and its row in `rfcs/README.md`. The Author
+  accepted it on 28 December 2026, before the end of its comment period (11 January 2027): a recorded deviation, as
+  for RFC 0006 to RFC 0009. Known limit, by decision of the Author: only the first mandate is reserved, so a later
+  revision of the mandate decided by the AI Manager can change the delegation or the reserved matters; it remains
+  visible in the Manager View.
 - `TRACEABILITY.md`: rows CR061-01 to CR061-05.
 - `translations/it/`: the Italian text carries the same rules, version `1.0.0-rc.10+it.1`.
 

@@ -12,8 +12,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 - **Conflicts of interest:** none
 - **Owner of the decision:** Author (Guide)
 - **Affected artifacts:** Guide §4, §5, §8; `TRACEABILITY.md`; the Italian translation. In a separate release: the Role Profiles and Tools of the AI Manager and the AI Coordinator
-- **State:** draft
-- **Dates:** opened 2026-12-28 · comment period ends 2027-01-11
+- **State:** accepted
+- **Dates:** opened 2026-12-28 · comment period ends 2027-01-11 · accepted 2026-12-28, before the end of the comment period (deviation, see Decision)
 - **Change requests:** CR-061 (decisions D-061-1, D-061-2, D-061-3) of the project "Eiraman Open Framework"
 - **Replaces in part:** RFC 0008, on the approvals that the AI Manager decides in the Human Manager's stead
 
@@ -78,13 +78,20 @@ The rule restricts what the AI Manager may decide (MINOR in the sense of VERSION
 
 ## Open questions
 
-1. **Later changes of the mandate.** The list names the approval of the first mandate. A later change of what was asked, of the spending cap or of the security chosen reaches the Human Manager; whether other later changes, such as a change of the delegation or of the reserved matters, also always reach them is not stated.
-2. **Running above the qualified level.** §14.2 asks an explicit decision of the Human Manager, which the AI Manager can take in their stead under §4, unless the mandate reserves the matter or the decision changes the security chosen.
-3. **Principles at the end of Design.** When the mandate reserves «impact on Vision, Principles or success criteria», whether the approval of the proposed Principles at the end of Design and planning (§8) always reaches the Human Manager is not stated.
-4. **New version of a project.** Whether the mandate of a new version of a project counts as a first mandate is not stated.
+1. **New version of a project.** Whether the mandate of a new version of a project counts as a first mandate is not stated and not decided.
 
 ## Decision
 
-*Filled in by the owner.* Accepted | Rejected | Postponed, on <date>, by <role>.
+**Accepted**, on 2026-12-28, by the Author: the decisions of CR-061 (D-061-1, D-061-2, D-061-3), as written in this RFC. Asked how to proceed with the RFC in draft, the Author decided: «Accettala ora» (*"Accept it now"*).
 
-Written reasons:
+The Author also decided three points left open in the draft:
+
+- **Later changes of the mandate.** Asked whether every later change of the mandate must reach the Human Manager, the Author decided: «No, resta così» (*"No, leave it as it is"*). Only the first mandate is reserved. Later changes are decided by the AI Manager, except what the list already keeps for the Human Manager: a higher spending cap and any change of what was asked or of the security chosen. **Known limit:** a revision of the mandate decided by the AI Manager can change the delegation or the reserved matters; it remains visible in the Manager View.
+- **Running above the qualified level.** Asked who decides to run a project above the qualified level, which means accepting a risk, the Author decided: «Il Manager AI» (*"The AI Manager"*). It stays with the AI Manager as in the text, as do the other decisions outside the list, the level upgrades, the model of the judge and the local engine included, unless the mandate reserves them or the decision changes the security chosen.
+- **Principles at the end of Design.** Asked whether their approval stays with the AI Manager or always reaches the Human Manager, the Author decided: «Resta al Manager AI» (*"It stays with the AI Manager"*).
+
+Written reasons: a person who directs a project must know which decisions will always reach them, so the list holds the first mandate, the matters the mandate reserves and the acceptance of the result, and it is written in one place. The other decisions stay with the AI Manager, within the delegation, so that the Human Manager governs by exception. The written reasons were drafted by the AI Coordinator from the Author's recorded requests and are confirmed by the Author with the final text, at the publication Do.
+
+**Deviation from the comment period.** The decision was taken before the end of the comment period (2027-01-11), as for RFC 0006 to RFC 0009. The deviation is recorded here and in the changelog; it does not change the process for later RFCs, and the founding contributors may reopen any point with a new RFC.
+
+**Implementation.** Applied in candidate 1.0.0-rc.10 of the Guide, which is not measured.
