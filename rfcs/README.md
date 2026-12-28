@@ -37,3 +37,4 @@ A rejected Guide RFC may be resubmitted with new evidence after 6 months.
 | [0007](0007-digital-seniority-pyramid.md) | Digital Seniority as a pyramid, review by samples and the agent dialect (the Interpreter replaced by RFC 0008) | Author (Guide) | accepted |
 | [0008](0008-ai-manager-proportionate-discovery.md) | The AI Manager, bound only by its laws, and a proportionate Discovery and Design | Author (Guide) | accepted |
 | [0009](0009-triage-of-findings-dependency-map.md) | Triage of review findings by the AI Manager, and the dependency map with the completeness and consistency check | Author (Guide) | accepted |
+| [0010](0010-what-always-reaches-the-human-manager.md) | What always reaches the Human Manager: first mandate, reserved matters and acceptance are not decided by the AI Manager | Author (Guide) | draft |

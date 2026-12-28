@@ -14,7 +14,7 @@ From 1.0.0-rc.2, paragraphs added or changed by an RFC have their own rows, list
 | Row | Guide section | Paragraph |
 |---|---|---|
 | R001 | Title block | The Eiraman Guide |
-| R002 | Title block | Version 1.0.0-rc.9 |
+| R002 | Title block | Version 1.0.0-rc.10 |
 | R003 | Title block | Status |
 | R004 | §0 About this Guide | Normative language |
 | R005 | §0 About this Guide | Values and Guidance |
@@ -447,6 +447,18 @@ Paragraphs changed by change request CR-059 in 1.0.0-rc.9 ([RFC 0009](rfcs/0009-
 | CR059-01 | §12 Writing for the Human Manager | Messages between agents (CR-059 L7, D; a message that fails the format check is not delivered as a message: its content is kept and only the form is redone) |
 | CR059-02 | §9 Commitments and artifacts | Work Package record (CR-059 L9, N; the maximum number of correction rounds is the last safeguard; the AI Manager MAY raise it only under three conditions and MUST record it) |
 
+## Rows added by CR-061
+
+Paragraphs changed by change request CR-061 in 1.0.0-rc.10 ([RFC 0010](rfcs/0010-what-always-reaches-the-human-manager.md)). The earlier rows stay as they are. Each row is normative (N) unless marked descriptive (D).
+
+| Row | Guide section | Paragraph |
+|---|---|---|
+| CR061-01 | §4 Accountabilities | Approvals in the Human Manager's stead (CR-061, N; complete list of what always reaches the Human Manager and that the AI Manager MUST NOT decide in their stead) |
+| CR061-02 | §4 Accountabilities | Human Manager, item on Do escalations and the result (CR-061, N; the result is accepted or rejected directly) |
+| CR061-03 | §5 3D escalation: Deny, Delegate, Do | Do through the AI Manager (CR-061, D; refers to the list) |
+| CR061-04 | §8 Lifecycle and events | Phases and decisions (CR-061, D; refers to the list) |
+| CR061-05 | §4 Accountabilities | AI Manager (CR-061, D; the list of what it does not decide is the exception to the four laws being its only rules) |
+
 ## Count check
 
 - G rows in the coverage table: **189** (160 in the first draft; 29 rows moved from the Extended Framework by PA-1 C and PA-6 B)
@@ -468,5 +480,7 @@ Paragraphs changed by change request CR-059 in 1.0.0-rc.9 ([RFC 0009](rfcs/0009-
 - Rows added by CR-057 and CR-058: **13** (7 normative, 6 descriptive); every normative one has a key word in capitals in its paragraph, and the descriptive ones add no key word to their paragraph. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
 
 - Rows added by CR-059: **2** (1 normative, 1 descriptive); the normative one has key words in capitals in its paragraph, and the descriptive one adds none. Checked for 1.0.0-rc.9 by reading each paragraph; the full coverage check below was not re-run.
+
+- Rows added by CR-061: **5** (2 normative, 3 descriptive); the normative ones have a key word in capitals in their paragraph or item, and the descriptive ones add none. Checked for 1.0.0-rc.10 by reading each paragraph; the full coverage check below was not re-run.
 
 Result: **PASS**. G rows in the coverage table equal rows mapped (189 = 189), and every RFC row maps to a paragraph of the Guide. The check is run by a script that reads the coverage table, this table and the Guide, finds each paragraph by its label, and tests the key words.

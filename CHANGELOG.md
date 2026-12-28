@@ -46,6 +46,48 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
   2026-11-27, with no change to the text; the "Not verified" point is closed under D-IT-1 (CR-032). The Guide version and the
   translation version are unchanged, and nothing is tagged (VERSIONING §1, notes).
 
+## [1.0.0-rc.10] - 2026-12-28
+
+Tenth release candidate. Not yet in force and **not measured**. It implements CR-061 of the method project,
+described in [RFC 0010](rfcs/0010-what-always-reaches-the-human-manager.md) (draft). It is a more restrictive
+rule for the AI Manager, wanted by the Human Manager: the approval of the first mandate, the matters that the
+mandate reserves to the Human Manager, and the acceptance or rejection of the result always reach the Human
+Manager, and the AI Manager does not decide them in their stead. The other rules on what reaches the Human
+Manager are unchanged. An obligation is added; the change is MINOR in the sense of VERSIONING. RFC 2119 key words
+in the whole Guide, from 1.0.0-rc.9: MUST 450 → 451, MUST NOT 80 → 81, SHOULD 7 → 7, SHOULD NOT 3 → 3, MAY 39 → 39
+(§4 +1 MUST and +1 MUST NOT).
+
+### Added
+
+- §4, *Approvals in the Human Manager's stead* (decision D-061-1): three items that MUST always reach the Human
+  Manager and that the AI Manager MUST NOT decide in their stead: the approval of the first mandate of the project;
+  the matters that the mandate reserves to the Human Manager; the acceptance or rejection of the result. The
+  declared exception of the informative mode stays: personal data and third parties do not reach the Human Manager
+  as a Do on that ground alone (§5).
+- `rfcs/0010-what-always-reaches-the-human-manager.md`, state draft, and its row in `rfcs/README.md`.
+- `TRACEABILITY.md`: rows CR061-01 to CR061-05.
+- `translations/it/`: the Italian text carries the same rules, version `1.0.0-rc.10+it.1`.
+
+### Changed
+
+- §4, *Approvals in the Human Manager's stead* (decisions D-061-2 and D-061-3): the paragraph now holds the complete
+  list of what always reaches the Human Manager. The items already in force (a higher spending cap, a change of what
+  was asked or of the security chosen, the Vision when the judge of Discovery is not «convergent», critical
+  information that cannot be assumed) are moved into the list with no change of meaning. Every other decision, one-way
+  doors included, is still decided by the AI Manager within the delegation of the mandate and recorded.
+- §4, *Human Manager*: the result is accepted or rejected directly.
+- §4, *AI Manager*: the sentence that its only rules are the four laws now names the one exception, the list of what
+  it does not decide; before, it would have contradicted the new rule.
+- §5, *Do through the AI Manager*, and §8, *Phases and decisions*: they refer to the list; before, they could be read
+  as letting the AI Manager decide a reserved matter or accept the result.
+- Title block, `README.md` and `TRACEABILITY.md` (R002): version 1.0.0-rc.10.
+- Link block at the foot: `[1.0.0-rc.10]` is added and `[Unreleased]` compares from v1.0.0-rc.10.
+
+### Removed
+
+- The reading by which the AI Manager could approve the first mandate, decide a reserved matter or accept the result
+  in the Human Manager's stead (by the decision of the Human Manager). No paragraph is removed.
+
 ## [1.0.0-rc.9] - 2026-12-18
 
 Ninth release candidate. Not yet in force and **not measured**. It
@@ -807,7 +849,8 @@ The method was published before as an Italian specification, numbered 0.1, 0.2 a
 which are not versions of this Guide and were not released from this repository. Their content is
 summarised in [HISTORY.md](HISTORY.md); the text of 0.3 is in [history/](history/).
 
-[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.9...main
+[Unreleased]: https://github.com/eiraman/guide/compare/v1.0.0-rc.10...main
+[1.0.0-rc.10]: https://github.com/eiraman/guide/compare/v1.0.0-rc.9...v1.0.0-rc.10
 [1.0.0-rc.9]: https://github.com/eiraman/guide/compare/v1.0.0-rc.8...v1.0.0-rc.9
 [1.0.0-rc.8]: https://github.com/eiraman/guide/compare/v1.0.0-rc.7...v1.0.0-rc.8
 [1.0.0-rc.7]: https://github.com/eiraman/guide/compare/v1.0.0-rc.6...v1.0.0-rc.7
