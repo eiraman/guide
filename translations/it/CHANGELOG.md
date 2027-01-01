@@ -23,9 +23,9 @@ the `guide` repository.
 
 ## [Unreleased]
 
-## [1.0.0-rc.10+it.1] - 2026-12-28
+## [1.0.0-rc.10+it.1] - 2027-01-01
 
-Translation of The Eiraman Guide 1.0.0-rc.10 (commit `9899ce4`), which implements CR-061 of the method project
+Translation of The Eiraman Guide 1.0.0-rc.10 (commit `c551d61`), which implements CR-061 of the method project
 ([RFC 0010](../../rfcs/0010-what-always-reaches-the-human-manager.md), accepted). It starts from
 `1.0.0-rc.9+it.1`, whose text is kept wherever the source is unchanged. Key words as in the source: the totals are
 451 DEVE/DEVONO, 81 NON DEVE/NON DEVONO, 7 DOVREBBE/DOVREBBERO, 3 NON DOVREBBE/NON DOVREBBERO and 39 PUÒ/POSSONO,
@@ -38,7 +38,7 @@ the same as the English text section by section (§4: +1 DEVE and +1 NON DEVE).
   it in their stead; the sentence on the four laws of the
   Manager AI names the list as its one exception.
 - **§5** «Do attraverso il Manager AI» and **§8** «Fasi e decisioni»: they refer to the list.
-- Title block and «Nota alla traduzione»: version 1.0.0-rc.10; the note cites the commit of the source (`9899ce4`).
+- Title block and «Nota alla traduzione»: version 1.0.0-rc.10; the note cites the commit of the source (`c551d61`).
 - `SOURCE-NOTES.md`: the source is 1.0.0-rc.10, point 18 included; the quotations of the points were checked again
   by script in the English text and are unchanged.
 

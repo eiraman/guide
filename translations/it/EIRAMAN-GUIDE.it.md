@@ -5,9 +5,9 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # La Guida Eiraman
 
-**Versione 1.0.0-rc.10 · dicembre 2026 · Release candidate**
+**Versione 1.0.0-rc.10 · gennaio 2027 · Release candidate**
 
-> **Nota alla traduzione.** Questo documento è la traduzione italiana curata di *The Eiraman Guide*, versione 1.0.0-rc.10 (repository `guide`, commit `9899ce4`). Versione della traduzione: **1.0.0-rc.10+it.1**. Il testo inglese, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md), è il testo canonico. La traduzione è curata e approvata dall'Autore (decisione D-IT-1). Il testo normativo è quello inglese, che prevale in caso di differenza. La traduzione non aggiunge, non toglie e non modifica alcuna regola. Sezioni e paragrafi hanno la stessa numerazione e lo stesso ordine dell'originale.
+> **Nota alla traduzione.** Questo documento è la traduzione italiana curata di *The Eiraman Guide*, versione 1.0.0-rc.10 (repository `guide`, commit `c551d61`). Versione della traduzione: **1.0.0-rc.10+it.1**. Il testo inglese, [EIRAMAN-GUIDE.md](../../EIRAMAN-GUIDE.md), è il testo canonico. La traduzione è curata e approvata dall'Autore (decisione D-IT-1). Il testo normativo è quello inglese, che prevale in caso di differenza. La traduzione non aggiunge, non toglie e non modifica alcuna regola. Sezioni e paragrafi hanno la stessa numerazione e lo stesso ordine dell'originale.
 >
 > Le parole chiave normative sono tradotte così, sempre in maiuscolo: MUST = DEVE (al plurale DEVONO); MUST NOT = NON DEVE (NON DEVONO); SHOULD = DOVREBBE (DOVREBBERO); SHOULD NOT = NON DOVREBBE (NON DOVREBBERO); MAY = PUÒ (POSSONO). Rendono le parole chiave inglesi con lo stesso significato (RFC 2119 e RFC 8174). I termini del metodo e le scelte di traduzione sono nel [glossario](GLOSSARY.it.md); i punti ambigui della fonte, tradotti fedelmente, sono in [SOURCE-NOTES.md](SOURCE-NOTES.md); le modifiche alla traduzione sono nel suo [CHANGELOG](CHANGELOG.md).
 
