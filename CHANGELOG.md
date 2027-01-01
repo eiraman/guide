@@ -46,7 +46,7 @@ with no change of meaning. [HISTORY.md](HISTORY.md) keeps the narrative history 
   2026-11-27, with no change to the text; the "Not verified" point is closed under D-IT-1 (CR-032). The Guide version and the
   translation version are unchanged, and nothing is tagged (VERSIONING §1, notes).
 
-## [1.0.0-rc.10] - 2026-12-28
+## [1.0.0-rc.10] - 2027-01-01
 
 Tenth release candidate. Not yet in force and **not measured**. It implements CR-061 of the method project,
 described in [RFC 0010](rfcs/0010-what-always-reaches-the-human-manager.md) (accepted). It is a more restrictive
